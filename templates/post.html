@@ -17,6 +17,9 @@
     {% for t in post.tags %}<a class="tag" href="{{ base }}/tags/{{ t }}/">{{ t }}</a>{% if not loop.last %}, {% endif %}{% endfor %}
   </p>
   {% endif %}
+  {% if buttondown_username %}
+  <p class="post-subscribe"><a href="#subscribe">Get new posts by email →</a></p>
+  {% endif %}
 
   {% if disqus_shortname %}
   <section class="post-comments">

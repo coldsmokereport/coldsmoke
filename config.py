@@ -32,6 +32,12 @@ GOOGLE_SITE_VERIFICATION = "-B49wlRzas7Iu1hZ_PhaqBeMyuBanAkhfAszXJUmGQ0"
 # (Cusdis, used until 2026-10-04, shut down its hosted service.)
 DISQUS_SHORTNAME = "https-coldsmokereport-github-io-coldsmoke"
 
+# ===== Email subscriptions (Buttondown) =====
+# Buttondown newsletter username — the sidebar sign-up form posts to it.
+# Empty = sign-up box hidden. Sending is done by email_new_posts.py in CI,
+# switched on by the BUTTONDOWN_API_KEY repo secret.
+BUTTONDOWN_USERNAME = "coldsmokereport"
+
 # ===== Repo paths =====
 ROOT = Path(__file__).resolve().parent
 POSTS_DIR = ROOT / "posts"

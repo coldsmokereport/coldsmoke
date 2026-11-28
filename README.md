@@ -56,6 +56,27 @@ Everything runs in the existing `snowclim` conda env: mistune 3.x (markdown,
 `table` plugin), jinja2, pandas, pyarrow, pyyaml. No npm, no build toolchain —
 charts are hand-rolled SVG in vanilla JS (`static/tracker.js`, `static/climo.js`).
 
+## Email subscribers (Buttondown, free tier ≤ 100 subscribers)
+
+- **Sign-up box** in the sidebar (`#subscribe`) plus a "Get new posts by email"
+  link under each post. Both appear only when `config.BUTTONDOWN_USERNAME` is set.
+  Confirmation email, unsubscribe link and "manage subscription" link are all
+  handled by Buttondown.
+- **Sending** = `email_new_posts.py --send`, the last step of the CI rebuild. When a
+  post goes public (Draft off) it waits for the page to go live, then emails the
+  title, opening paragraph and a "Read the rest" link to every subscriber.
+  Needs the `BUTTONDOWN_API_KEY` repo secret; without it the step does nothing.
+- **Sent once.** A post counts as sent if any Buttondown email links to its URL, or
+  if it's in `email_seed.json` (posts live before email went on). Re-saving a post
+  never resends. The email carries the version from the **first** save with
+  Draft off, so keep Draft on until it's ready.
+- **Skip a post:** frontmatter `email: false` (CMS toggle "Email to subscribers").
+- **Safety stop:** more than 3 unsent posts at once → sends nothing and fails the
+  CI run (likely a seed problem; re-run `--seed`).
+- Local tools: `python email_new_posts.py` (dry run), `--check` (test the key),
+  `--preview <slug> --out f.html` (see an email before it goes).
+- Subscriber choices (e.g. "forecasts only") need Buttondown's paid tagging add-on.
+
 ## Deploy
 
 GitHub Pages → Settings → Pages → Deploy from branch → `main` / `/docs`.

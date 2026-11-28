@@ -1,0 +1,26 @@
+{
+  "note": "Posts that were live before email went on; never emailed. Written by email_new_posts.py --seed.",
+  "seeded_at": "2026-11-28T23:00:53Z",
+  "slugs": [
+    "wet-and-windy",
+    "atmospheric-review",
+    "enjoy-the-snow",
+    "second-wave-moving-through-tonight",
+    "winter-has-arrived",
+    "a-real-winter-storm-and-an-update-on-el-nino",
+    "pattern-change",
+    "fall-never-leaves",
+    "solid-snowfall-totals-but-a-concerning-forecast",
+    "up-next",
+    "recap-season-check-in-and-looking-ahead",
+    "quick-update-monday-pm",
+    "storm-recap",
+    "storm-update",
+    "an-october-surprise-rain-or-snow",
+    "when-should-you-put-your-winter-tires-on",
+    "snow-day",
+    "incoming",
+    "weekend-snow",
+    "el-nino-and-bridger-bowl-record-winter"
+  ]
+}

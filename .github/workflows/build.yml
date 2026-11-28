@@ -53,3 +53,13 @@ jobs:
             git pull --rebase origin main
             git push
           fi
+
+      # Email any newly published post to Buttondown subscribers (title,
+      # opening paragraph, link). Waits for the post page to go live first.
+      # Buttondown is the record of what's been sent, so re-saves never resend
+      # and nothing is committed. No BUTTONDOWN_API_KEY secret = does nothing.
+      - name: Email new posts
+        timeout-minutes: 30
+        env:
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+        run: python email_new_posts.py --send

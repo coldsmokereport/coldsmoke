@@ -166,6 +166,7 @@ def jinja_env(base: str) -> Environment:
         site_description=config.SITE_DESCRIPTION,
         now_year=datetime.now().year,
         disqus_shortname=config.DISQUS_SHORTNAME,
+        buttondown_username=config.BUTTONDOWN_USERNAME,
         social_image=abs_url(config.SOCIAL_IMAGE),
         google_site_verification=config.GOOGLE_SITE_VERIFICATION,
     )
