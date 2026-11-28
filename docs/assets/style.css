@@ -207,6 +207,22 @@ img { max-width: 100%; height: auto; }
 .sb-tags .tag:hover { text-decoration: underline; }
 .sb-note { color: var(--ink-3); font-size: 0.72rem; line-height: 1.5; margin: 0.4rem 0 0; }
 
+/* Email sign-up (Buttondown) */
+.sb-subscribe { display: flex; gap: 0.35rem; margin: 0.5rem 0 0.2rem; }
+.sb-subscribe input[type="email"] {
+  flex: 1; min-width: 0; font: inherit; color: var(--ink); background: var(--paper);
+  border: 1px solid var(--hairline); border-radius: 3px; padding: 0.35rem 0.45rem;
+}
+.sb-subscribe input[type="email"]:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+.sb-subscribe button {
+  font: inherit; font-weight: 600; color: #fff; background: var(--ridge);
+  border: none; border-radius: 3px; padding: 0.35rem 0.7rem; cursor: pointer;
+}
+.sb-subscribe button:hover { background: var(--accent); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden;
+           clip: rect(0 0 0 0); white-space: nowrap; }
+.post-subscribe { font-family: var(--sans); font-size: 0.85rem; margin: 0.6rem 0 0; }
+
 /* Blog-archive year tree */
 .arch-year summary {
   cursor: pointer; padding: 0.22rem 0; list-style: none;
