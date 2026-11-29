@@ -8,7 +8,7 @@ tags:
   - ski
   - big sky
   - bozeman
-draft: true
+draft: false
 email: true
 description: Storm totals, a look ahead, and new email notifications
 image: ''
