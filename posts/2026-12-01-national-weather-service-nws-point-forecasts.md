@@ -38,7 +38,7 @@ Snowfall is trickier, because it depends on how you measure it. The NWS snowfall
 
 I believe these NWS changes were done for a few reasons: 1) Give local forecast offices more time/bandwidth for warnings, communicating with local officials, etc. 2) To prevent large discontinuities between forecast areas that were often seen in the national maps, which could lead to large, unphysical differences in forecasts for Bridger Bowl vs. points just to the east (see the inset map above). 3) The models have improved greatly in the past 5–10 years. I think the jury is still out on whether this is a net improvement or not for our forecasts, but hopefully this better educates readers. Please feel free to add any follow-up questions in the comments.
 
-**Forecast:** The next potential storm on tap looks to move through on Friday into Saturday. This one looks quite a bit different from the previous atmospheric river event. 700 mb temperatures are about −8 to −9 °C with this storm, so the snow should be lighter, lower-density snow than the previous storm. 
+**Forecast:** The next potential storm on tap looks to move through on Friday into Saturday. This one looks quite a bit different from the previous atmospheric river event. 700 mb temperatures are about −8 to −9 °C with this storm, so it should be lighter, lower-density snow than the previous storm. 
 
 ![](/assets/images/spread_maps_v2c_12z.png)
 
