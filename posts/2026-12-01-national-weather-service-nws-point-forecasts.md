@@ -30,7 +30,7 @@ The national forecast grids typically begin with the National Blend of Models (N
 
 ![](/assets/images/blog8_day1_vs_day5_web.jpg)
 
-What does this mean for actual forecast accuracy, especially regarding mountain snowfall for our locality? Before the change, the official forecast ran about 11% low on wet days at SNOTEL gauges in southwest Montana, while the computer blend ran about 17% low, so the local edits were helping. Since the change, both have been within a few percent of what fell, however, there are indications of a potential slight high bias now. This is only about half a winter of storms, though, so we need more data before making any sweeping conclusions.
+What does this mean for actual forecast accuracy, especially regarding mountain snowfall for our locality? Before the change, the official forecast ran about 11% low on wet days at SNOTEL gauges in southwest Montana, while the computer blend ran about 17% low, so the local edits were helping. Since the change, both have been within a few percent of what fell, with indications of a slight high bias. However, this is only about half a winter of storms, so we probably need more data before making any sweeping conclusions.
 
 ![](/assets/images/blog9_qpf_vs_snotel_v3b.png)
 
