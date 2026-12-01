@@ -5,8 +5,34 @@
   <link href="https://coldsmokereport.com/feed.xml" rel="self"/>
   <link href="https://coldsmokereport.com/"/>
   <id>https://coldsmokereport.com/</id>
-  <updated>2026-11-28T12:00:00Z</updated>
+  <updated>2026-12-01T12:00:00Z</updated>
   <author><name>Trey</name></author>
+  
+  <entry>
+    <title>National Weather Service (NWS) Point Forecasts</title>
+    <link href="https://coldsmokereport.com/posts/national-weather-service-nws-point-forecasts/"/>
+    <id>https://coldsmokereport.com/posts/national-weather-service-nws-point-forecasts/</id>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <content type="html">&lt;p&gt;This is a longer one, so buckle in. If you only care about the upcoming forecast, feel free to scroll down.&lt;/p&gt;
+&lt;p&gt;National Weather Service (NWS) &amp;quot;point forecasts&amp;quot;: what are they? If you&#39;ve ever visited weather.gov, any time you type a location into the local forecast search box in the upper left, the result is a point forecast. The same goes for any time you click on the map view (see the example below). Are these human or computer/model generated forecasts? As I&#39;m sure many of you can guess, they&#39;re automatically generated from forecast grids that start from computer models and are reviewed / edited by forecasters. While not perfect, these are usually pretty good for an initial idea of the forecast. However, I&#39;d be cautious with exact snowfall amounts, especially for mountain locations. &lt;em&gt;FYI: Weather.gov doesn&#39;t have a phone app, but you can save a point-forecast page to your phone&#39;s home screen.&lt;/em&gt;&lt;/p&gt;
+&lt;div class=&#34;embed&#34;&gt;&lt;video controls autoplay loop muted playsinline width=&#34;100%&#34; poster=&#34;/assets/images/pointvid_crop_poster.jpg&#34;&gt;
+  &lt;source src=&#34;https://coldsmokereport.com/assets/images/pointvid_crop.mp4&#34; type=&#34;video/mp4&#34;&gt;
+&lt;/video&gt;&lt;/div&gt;
+&lt;p&gt;A major change happened in the past ~year, largely in response to a massive reorganization within NOAA and the NWS (which falls within NOAA). One such change wasn&#39;t widely announced, but it has big implications for forecasts that many of us use and receive on our phones and computers. Point forecasts are derived from gridded forecast fields put out by each local NWS office for its County Warning Area (CWA). In Bozeman (Bridger and Big Sky) we fall within Great Falls&#39; responsibility. However, as you can see from the map inset below, we&#39;re right on the border with the Billings office as well.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://coldsmokereport.com/assets/images/blog5_offices_map.png&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;The national forecast grids typically begin with the National Blend of Models (NBM), followed by forecaster modifications (to account for model biases, local effects, etc.). Since this spring, days 4–7 of forecasts are officially the &lt;a href=&#34;https://www.weather.gov/media/wrn/calendar/NBMUserWebinar4-15-26.pdf&#34;&gt;National Blend&lt;/a&gt; with only minor edits from the national Weather Prediction Center (WPC), working with the local offices. For days 1–3, however, I believe local offices still start from the blend and contribute their own edits, though it sounds like this may also soon be handed off to the WPC.&lt;/p&gt;
+&lt;p&gt;What does this mean for actual forecast accuracy, especially regarding mountain snowfall for our locality? Before mid-February 2026, the official forecast ran about 11% low on wet days at SNOTEL gauges in southwest Montana, while the computer blend ran about 17% low, so the local edits were helping. Since then, both have been within a few percent of what fell, with indications of a slight high bias. However, this is only about half a winter of storms, so we probably need more data before making any sweeping conclusions.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://coldsmokereport.com/assets/images/blog9_qpf_vs_snotel_v3b.png&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;Precipitation forecasts for the next three days at SNOTEL gauges in southwest Montana, on days with at least 0.1 inch observed or forecast. Left: forecast total as a percent of what fell (dashed line = observed). Right: average daily error. Whiskers show the 95% range.&lt;/p&gt;
+&lt;p&gt;Snowfall is trickier, because it depends on how you measure it. The NWS snowfall forecast is its precipitation forecast times a snow-to-liquid ratio, about 12:1 on average. SNOTEL depths undercount fresh snow because the snowpack settles, and even board measurements have error bars. For skiers, the official snowfall forecast has run about 28% below the Bridger Bowl board over the past six winters. Maybe a bit of Bridger Bowl magic too, but I also think it&#39;s just really hard to verify snowfall.&lt;/p&gt;
+&lt;p&gt;NOAA says the goal is to give local offices more time for warnings and communicating forecast scenarios. I think the jury is still out on whether this is a net improvement for our forecasts. Please feel free to add any follow-up questions in the comments.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Forecast:&lt;/strong&gt; The next potential storm on tap looks to move through on Friday into Saturday. This one looks quite a bit different from the previous atmospheric river event. 700 mb temperatures are about −8 to −9 °C with this storm, so it should be lighter, lower-density snow than the previous storm. &lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://coldsmokereport.com/assets/images/spread_maps_v2c_12z.png&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;Based on the ensembles and models shown above, we’ll go with an initial forecast of 2–4+ inches for both Bridger and Big Sky, with Bridger having more upside if Friday&#39;s easterly upslope flow comes through. There’s definitely still a good bit of uncertainty. The National Blend, the basis of the NWS grids, is lower at 1–2&amp;quot;, so the NWS grids will probably show less than this, which ties into the content above.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Disclaimer: These views are my own personal views and do not represent those of NOAA or my employer.&lt;/em&gt;&lt;/p&gt;
+</content>
+    <category term="forecast"/><category term="bridger bowl"/><category term="snow"/><category term="ski"/><category term="bozeman"/><category term="big sky"/>
+  </entry>
   
   <entry>
     <title>Powder Day</title>
@@ -428,29 +454,6 @@
 &lt;/video&gt;&lt;/div&gt;
 </content>
     <category term="forecast"/>
-  </entry>
-  
-  <entry>
-    <title>Weekend Snow</title>
-    <link href="https://coldsmokereport.com/posts/weekend-snow/"/>
-    <id>https://coldsmokereport.com/posts/weekend-snow/</id>
-    <updated>2026-10-07T12:00:00Z</updated>
-    <content type="html">&lt;p&gt;Thanks, all, for the warm reception to the launch of this blog! It makes me excited that so many in our community are interested in the weather. Today’s post will cover this weekend’s potential storm. ❄️ ⛷🏂&lt;/p&gt;
-&lt;p&gt;It’s hard to believe with how warm it’s been over this past week (we’re just a few degrees shy of record highs for the date), but we may be talking about the potential for enough snow to ski early next week (at least for those with rock skis and flexible ACLs). Wait, what? Skiing already? Let me start off by saying that this is a very complex forecast. Why? We have a traditional frontal / mid-latitude storm system moving in from the west, but it’ll also be interacting with Hurricane Rachel that will be moving northward from the eastern Pacific. &lt;/p&gt;
-&lt;div class=&#34;embed&#34;&gt;&lt;video controls autoplay loop muted playsinline width=&#34;100%&#34;&gt;
-  &lt;source src=&#34;https://coldsmokereport.com/assets/images/loop_500mb_2026100700.mp4&#34; type=&#34;video/mp4&#34;&gt;
-&lt;/video&gt;&lt;/div&gt;
-&lt;p&gt;On Saturday PM a strong cold front will move through bringing heavy mountain precipitation that should quickly transition to snow at all elevations. Both the ECMWF (European weather model) and Google DeepMind (AI model) are trending more bullish with potential snowfall. Below is UofUtah’s downscaled snow ensemble (meaning it uses the large global GFS and ECMWF models and tries to “downscale” or extrapolate what precipitation might look like on smaller scales due to terrain effects, etc.). The GEFS and ECMWF ensembles in the Utah Snow Ensemble graphics below both show a mean of &amp;gt; 1&amp;quot; of water content. For early season storms we generally want more water content (less cold smoke) to help build our base. &lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://coldsmokereport.com/assets/images/ENSGEFSDSPL_BBALP2026100700F240.png&#34; alt=&#34;University of Utah snow ensemble for Bridger Bowl&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;In the plots above you can see that both the GEFS and ECMWF ensembles are generally in decent agreement with the water content but less so on overall snowfall amounts. This is because the GEFS is quite a bit warmer than the ECMWF ensembles. Though I can’t completely discount that solution, it seems like it’s more of an outlier and I’d maybe lean towards the colder solutions with more snowfall based on current guidance.&lt;/p&gt;
-&lt;p&gt;With this, my current expectations would be 6–12”+ for the upper mountains at Bridger and Big Sky. Also, I think there&#39;s a decent likelihood of our first in-town snow in Bozeman overnight Saturday. Note that the IFS and GFS operational runs keep things a bit warmer and drier, which would make these totals lower. At this time, though, those models seem to be outliers. There&#39;s a pretty strong precipitation gradient from northwest - southeast that I&#39;m keeping an eye on as well.  I’ll also add that this is a quite complex forecast due to the interactions of multiple features here. Furthermore, I’d expect decreased predictability overall in the upcoming pattern for the next 2+ weeks. A former professor of mine writes a very interesting Utah-based blog (also helps run weather.utah.edu, where I got the plume graphic from) with a recent post on how western Pacific typhoons may be affecting the pattern downstream over the Intermountain West: &lt;a href=&#34;https://wasatchweatherweenies.blogspot.com/2026/10/how-to-break-jet-stream.html&#34;&gt;https://wasatchweatherweenies.blogspot.com/2026/10/how-to-break-jet-stream.html&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;And for the hardcore weather nerds: &lt;a href=&#34;https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2015GL065082&#34;&gt;https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2015GL065082&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Thanks for reading!&lt;/p&gt;
-&lt;p&gt;-Trey&lt;/p&gt;
-&lt;p&gt;P.S. for our friends farther west near Missoula and the Bitterroots, totals look a bit lighter.&lt;/p&gt;
-&lt;div class=&#34;embed&#34;&gt;&lt;iframe src=&#34;https://strawpoll.com/embed/ajnE1l7EBnW&#34; style=&#34;width:100%;height:480px;border:0;&#34; loading=&#34;lazy&#34;&gt;&lt;/iframe&gt;&lt;/div&gt;
-</content>
-    <category term="forecast"/><category term="snow"/><category term="bridger bowl"/><category term="big sky"/>
   </entry>
   
 </feed>
