@@ -28,4 +28,6 @@ The national forecast grids that each NWS office is responsible for is shown bel
 
 ![](/assets/images/blog6_fingerprint_days_v2_web.jpg)
 
+Now what does this mean for actual forecast accuracy for our locality. 
+
 _Disclaimer: These views are my own personal views and do not represent those of NOAA or my employer._
