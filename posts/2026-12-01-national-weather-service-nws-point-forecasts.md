@@ -8,9 +8,9 @@ tags:
   - ski
   - bozeman
   - big sky
-draft: true
-email: false
-description: ''
+draft: false
+email: true
+description: How NWS point forecasts are made, how they verify for Bridger and Big Sky, and a first look at Friday's storm.
 image: ''
 ---
 
