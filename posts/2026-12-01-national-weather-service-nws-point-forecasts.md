@@ -36,7 +36,7 @@ _Precipitation forecasts for the next three days at SNOTEL gauges in southwest M
 
 Snowfall is trickier, because it depends on how you measure it. The NWS snowfall forecast is its precipitation forecast times a snow-to-liquid ratio, about 12:1 on average. SNOTEL depths undercount fresh snow because the snowpack settles, and even board measurements have error bars. For skiers, the official snowfall forecast has run about 28% below the Bridger Bowl board over the past six winters. Maybe a bit of Bridger Bowl magic too, but I also think it's just really hard to verify snowfall.
 
-NOAA says the goal of this forecasting shift towards the WPC is to give local offices more time for warnings and communicating forecast scenarios. I think the jury is still out on whether this is a net improvement for our forecasts here in the mountains around Bozeman. Please feel free to add any follow-up questions in the comments.
+NOAA says the goal of this shift toward WPC is to let local forecasters focus on describing possible forecast scenarios instead of repeatedly editing the longer-range forecast. I think that's reasonable, but the jury is still out on whether this is a net improvement for our forecasts here in the mountains around Bozeman. Please feel free to add any follow-up questions in the comments.
 
 **Forecast:** The next potential storm on tap looks to move through on Friday into Saturday. This one looks quite a bit different from the previous atmospheric river event. 700 mb temperatures are about −8 to −9 °C with this storm, so it should be lighter, lower-density snow than the previous storm. 
 
