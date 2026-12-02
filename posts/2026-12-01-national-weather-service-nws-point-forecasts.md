@@ -26,7 +26,7 @@ A major change happened in the past \~year, largely in response to a massive reo
 
 ![](/assets/images/blog5_offices_map.png)
 
-The national forecast grids typically begin with the National Blend of Models (NBM), followed by forecaster modifications (to account for model biases, local effects, etc.). Since this spring, days 4–7 of forecasts are officially the [National Blend](https://www.weather.gov/media/wrn/calendar/NBMUserWebinar4-15-26.pdf) with only minor edits from the national Weather Prediction Center (WPC), working with the local offices. For days 1–3, however, I believe local offices still start from the blend and contribute their own edits, though it sounds like this may also soon be handed off to the WPC. 
+The national forecast grids (that all local NWS offices use) typically begin with the National Blend of Models (NBM), followed by local forecaster modifications (to account for model biases, local effects, etc.). Since this spring, days 4–7 of forecasts are officially the [National Blend](https://www.weather.gov/media/wrn/calendar/NBMUserWebinar4-15-26.pdf) with only minor edits from the national Weather Prediction Center (WPC), working with the local offices. For days 1–3, however, I believe local offices still start from the blend and contribute their own edits, though it sounds like this may also soon be handed off to the WPC. 
 
 What does this mean for actual forecast accuracy, especially regarding mountain snowfall for our locality? Before mid-February 2026, the official forecast ran about 11% low on wet days at SNOTEL gauges in southwest Montana, while the computer blend ran about 17% low, so the local edits were helping. Since then, both have been within a few percent of what fell, with indications of a slight high bias. However, this is only about half a winter of storms, so we probably need more data before making any sweeping conclusions.
 
@@ -36,7 +36,7 @@ _Precipitation forecasts for the next three days at SNOTEL gauges in southwest M
 
 Snowfall is trickier, because it depends on how you measure it. The NWS snowfall forecast is its precipitation forecast times a snow-to-liquid ratio, about 12:1 on average. SNOTEL depths undercount fresh snow because the snowpack settles, and even board measurements have error bars. For skiers, the official snowfall forecast has run about 28% below the Bridger Bowl board over the past six winters. Maybe a bit of Bridger Bowl magic too, but I also think it's just really hard to verify snowfall.
 
-NOAA says the goal is to give local offices more time for warnings and communicating forecast scenarios. I think the jury is still out on whether this is a net improvement for our forecasts. Please feel free to add any follow-up questions in the comments.
+NOAA says the goal of this forecasting shift towards the WPC is to give local offices more time for warnings and communicating forecast scenarios. I think the jury is still out on whether this is a net improvement for our forecasts here in the mountains around Bozeman. Please feel free to add any follow-up questions in the comments.
 
 **Forecast:** The next potential storm on tap looks to move through on Friday into Saturday. This one looks quite a bit different from the previous atmospheric river event. 700 mb temperatures are about −8 to −9 °C with this storm, so it should be lighter, lower-density snow than the previous storm. 
 
