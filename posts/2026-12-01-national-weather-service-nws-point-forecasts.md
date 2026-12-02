@@ -42,6 +42,8 @@ NOAA says the goal of this shift toward WPC is to let local forecasters focus on
 
 ![](/assets/images/spread_maps_v2c_12z.png)
 
-Based on the ensembles and models shown above, we’ll go with an initial forecast of 2–4+ inches for both Bridger and Big Sky, with Bridger having more upside if Friday's easterly upslope flow comes through. There’s definitely still a good bit of uncertainty. The National Blend, the basis of the NWS grids, is lower at 1–2", so the NWS grids will probably show less than this, which ties into the content above.
+Based on the ensembles and models shown above, we’ll go with an initial forecast of 2–4+ inches for both Bridger and Big Sky, with Bridger having more upside if Friday's easterly upslope flow comes through. There’s definitely still a good bit of uncertainty. The National Blend, the basis of the NWS grids, is lower at 1–2", so the NWS grids will probably show less than this, which ties into the content above. I'll try to provide an update later this week once more of the details are ironed out. Thanks for reading!
+
+-Trey
 
 _Disclaimer: These views are my own personal views and do not represent those of NOAA or my employer._
