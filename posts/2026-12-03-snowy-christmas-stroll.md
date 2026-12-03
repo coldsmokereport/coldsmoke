@@ -24,6 +24,6 @@ Below is a visualization (gray band = my forecast) of how the models have trende
 
 ![](/assets/images/trend_range_v3.png)
 
-This storm will also be much colder than the previous one, so I think some accumulating snow in Bozeman is a good bet. It should make for a fun and festive Christmas Stroll. Also, the NWS has issued a Winter Storm Watch for the mountains south of town including Big Sky with a forecast of up to 7–11 inches at the upper reaches of the mountains. Enjoy the snow!
+This storm will also be much colder than the previous one, so I think some accumulating snow in Bozeman is a good bet. It should make for a fun and festive Christmas Stroll. Also, the NWS has issued a Winter Weather Advisory for the mountains south of town, including Big Sky, from midnight tonight to 11 AM Saturday, with 4–8 inches forecast near pass level and locally higher amounts in the higher terrain. Enjoy the snow!
 
 -Trey
