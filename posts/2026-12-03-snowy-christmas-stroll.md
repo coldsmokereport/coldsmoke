@@ -20,6 +20,10 @@ As shown below, the storm will likely come in 2 waves: The first Thursday night 
 
 ![](/assets/images/maps_single_v1.png)
 
-Below is a visualization of how the models have trended over the past day or 2. Overall, you can see they've definitely trended in the right direction with the exception of maybe the most recent European model run. Erring slightly on the conservative side, for now I'll go with 2–4+ inches at Bridger and 3–7 inches at Big Sky, noting that if the GFS is closer to the correct solution those totals will end up being too low.
+Below is a visualization of how the models have trended over the past day or 2. Overall, you can see they've definitely trended in the right direction with the exception of maybe the most recent European model run. Erring slightly on the conservative side, for now I'll go with 2–4+ inches at Bridger and 3–7 inches at Big Sky (especially given the European model and less favorable flow direction), noting that if the GFS is closer to the correct solution those totals will end up being too low. Also, these precipitation forecasts aren't corrected for potential higher resolution terrain enhancements (or shadowing). And it's worth mentioning that the models have underestimate Bridger pretty consistently so far this year.
 
-![](/assets/images/trend_range_v1.png)
+![](/assets/images/trend_range_v2.png)
+
+This storm will also be much colder than the previous one, so I think some accumulating snow in Bozeman is a good bet. It should make for a fun and festive Christmas stroll. Enjoy the snow!
+
+-Trey
