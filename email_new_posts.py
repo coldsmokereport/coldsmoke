@@ -99,7 +99,10 @@ def opening_paragraphs(body_html: str) -> list[str]:
 
 def email_body(p: dict) -> str:
     """HTML body for Buttondown. Its footer (unsubscribe, manage) is added on send."""
-    url = html.escape(p["url"], quote=True)
+    # ?ref=email tags email clicks so GoatCounter shows them as referrer "email"
+    # (email apps send no referrer). The bare URL stays a substring, so the
+    # already-sent check in main() still matches old and new emails.
+    url = html.escape(p["url"] + "?ref=email", quote=True)
     parts = [
         "<!-- buttondown-editor-mode: fancy -->",
         f'<h2><a href="{url}">{html.escape(p["title"])}</a></h2>',
