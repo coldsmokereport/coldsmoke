@@ -17,6 +17,11 @@ image: ''
 
 Before getting into the forecast, I just wanted to do a quick update on the status of our snowpack. Although the snowfall track ([https://coldsmokereport.com/tracker/](https://coldsmokereport.com/tracker/)) suggests that we’re slightly above average for this time of year, the SWE numbers from surrounding SNOTEL stations indicates that we’re closer to 60–70% of average snowpack water content. Why are we seeing the discrepancy? As noted in earlier posts, much of the early-mid October snow melted off during a warm period. However, on shaded and north facing aspects, some of these areas didn’t fully melt off and the SNOTELs aren’t always fully representative of the entire region. For example, in the Bridgers we rely on the Brackets Creek SNOTEL around 7400 feet elevation, however, there can often be a fairly substantial gradient in snowfall and SWE between 7k-9k feet. Interestingly, if we compare to last year, we’re actually on par or slightly worse. I know most forgot after the abysmal Jan-March, but we actually started off last season on track.
 
+![](/assets/images/Screen%20Shot%202026-12-08%20at%205.54.40%20AM.png)
+
+![SWE for Lone Peak](/assets/images/Screen%20Shot%202026-12-08%20at%205.55.50%20AM.png)
+_SWE for Lone Peak: This year vs. last year and climatology_
+
 **Forecast:** After a pleasant past few days, conditions will quickly turn back to a stormier pattern. Three separate storm systems look to be on track to impact parts of SW Montana through the weekend, just in time for Bridger’s opening!
 
 **Tuesday–Wednesday**: Later today (Tuesday), the first in a series of 3 trough will begin to impact SW Montana. This first storm should be fairly quick hitting. The big story with this one will be the wind. A High Wind Warning is currently in effect for the Bridgers with 30–40 MPH westerly winds gusting to 65 MPH+ on ridgelines. Winds should be a little lower by Big Sky but gusts up to 40–50+ MPH are still possible. The peak of the winds should occur during the PM - overnight period.
