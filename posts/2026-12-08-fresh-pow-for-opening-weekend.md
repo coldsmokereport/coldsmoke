@@ -20,17 +20,26 @@ Before getting into the forecast, I just wanted to do a quick update on the stat
 ![](/assets/images/Screen%20Shot%202026-12-08%20at%205.54.40%20AM.png)
 
 ![SWE for Lone Peak](/assets/images/Screen%20Shot%202026-12-08%20at%205.55.50%20AM.png)
+
 _SWE for Lone Peak: This year vs. last year and climatology_
 
 **Forecast:** After a pleasant past few days, conditions will quickly turn back to a stormier pattern. Three separate storm systems look to be on track to impact parts of SW Montana through the weekend, just in time for Bridger’s opening!
 
 **Tuesday–Wednesday**: Later today (Tuesday), the first in a series of 3 trough will begin to impact SW Montana. This first storm should be fairly quick hitting. The big story with this one will be the wind. A High Wind Warning is currently in effect for the Bridgers with 30–40 MPH westerly winds gusting to 65 MPH+ on ridgelines. Winds should be a little lower by Big Sky but gusts up to 40–50+ MPH are still possible. The peak of the winds should occur during the PM - overnight period.
 
-For snowfall, this first wave likely won’t bring huge accumulations. Right now most models are indicating about 1–2 inches of snowfall for Bridger and Big Sky. I think Bridger will likely get more water content out of this one with orographic enhancement from the strong westerly winds. I’ll be interested to see how this one plays out. Scientifically speaking, when you orographically enhanced precipitation, in lighter winds, it leads to a peak in water content/precipitaiton near the crest level. However, in very strong wind scenarios like today/tomorrow, the precipitation advects farther downstream, meaning areas farther down the mountain may have equally high totals. Also, the wind secondarily, actually increases the density of snowfall. The wind fractures the dendritic structure of snowfall into fragments, allowing for less air pockets and a more dense consistency (often doesn’t ski as well either). Honestly, I’m okay with this for our first in a series of storms and would much rather the windy one on the front end as a “base builder”
+![](/assets/images/fig_blog_v7_bridger_wind_temp.png)
+
+For snowfall, this first wave likely won’t bring huge accumulations. Right now most models are indicating about 1–2 inches of snowfall for Bridger and Big Sky. I think Bridger will likely get more water content out of this one with orographic enhancement from the strong westerly winds. I’ll be interested to see how this one plays out. Scientifically speaking, when you orographically enhanced precipitation, in lighter winds, it leads to a peak in water content/precipitaiton near the crest level. However, in very strong wind scenarios like today/tomorrow, the precipitation advects farther downstream, meaning areas farther down the mountain may have equally high totals. Also, the wind secondarily, actually increases the density of snowfall. The wind fractures the dendritic structure of snowfall into fragments, allowing for less air pockets and a more dense consistency (often doesn’t ski as well either). Honestly, I’m okay with this for our first in a series of storms and would much rather the windy one on the front end as a “base builder”.
+
+![](/assets/images/fig_blog_v6_1c_snow_layer.png)
 
 **Friday–Saturday**: After a brief/quick warm up on Thursday, another front will move through the region early Friday bringing more snowfall with it. Right now this wave looks a little more promising with higher snowfall totals and a bit less wind. It’s a little too early for specifics on timing re Bridger’s opening Friday, but it could be a good last chair kind of day.
 
 One additional storm may also impact the region on Sunday. I’ll try to have more details on this one once we have a little more clarity after today’s storm.
+
+<video controls autoplay loop muted playsinline width="100%">
+  <source src="%BASE%/assets/images/euro_storms_2026120800_v1.mp4" type="video/mp4">
+</video>
 
 Right now I think storm totals through Sunday should be at least **6–12+ inches** at **Bridger Bowl** and **5–10 inches** at **Big Sky**. If either of the weekend storms continue to look like they’ll come in more aggressive, these totals will be bumped up a bit more. Thanks for reading and enjoy the stormy period!
 
