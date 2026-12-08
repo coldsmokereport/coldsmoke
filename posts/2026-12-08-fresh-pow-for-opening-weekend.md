@@ -15,11 +15,11 @@ description: ''
 image: ''
 ---
 
-Before getting into the forecast, I just wanted to do a quick update on the status of our snowpack. Although the snowfall track ([https://coldsmokereport.com/tracker/](https://coldsmokereport.com/tracker/)) suggests that we’re slightly above average for this time of year, the SWE numbers from surrounding SNOTEL stations indicates that we’re closer to 60–70% of average snowpack water content. Why are we seeing the discrepancy? As noted in earlier posts, much of the early-mid October snow melted off during a warm period. However, on shaded and north facing aspects, some of these areas didn’t fully melt off and the SNOTELs aren’t always fully representative of the entire region. For example, in the Bridgers we rely on the Brackets Creek SNOTEL around 7400 feet elevation, however, there can often be a fairly substantial gradient in snowfall and SWE between 7k-9k feet. Interestingly, if we compare to last year, we’re actually on par or slightly worse. I know most forgot after the abysmal Jan-March, but we actually started off last season on track.
+Before getting into the forecast, I just wanted to do a quick update on the status of our snowpack. Although the [snowfall tracker](https://coldsmokereport.com/tracker/) suggests that Bridger is slightly above average (Big Sky a bit below), the SWE numbers from surrounding SNOTEL stations indicate that we’re roughly 60–75% of median snowpack water content. Why are we seeing the discrepancy? As noted in earlier posts, much of the early-mid October snow melted off during a warm period. However, on shaded, north-facing aspects some of that snow didn't fully melt off, and the SNOTELs aren’t always fully representative of the entire region. For example, in the Bridgers we rely on the Brackett Creek SNOTEL around 7,400 feet; however, there can often be a fairly substantial gradient in snowfall and SWE between 7k and 9k feet. Interestingly, if we compare to last year, we're actually behind where we were. I know most forgot after the abysmal Jan-March, but we actually started off last season on track.
 
-![](/assets/images/Screen%20Shot%202026-12-08%20at%205.54.40%20AM.png)
+![Snowpack water content as a percent of median, Dec 7](/assets/images/Screen%20Shot%202026-12-08%20at%205.54.40%20AM.png)
 
-![SWE for Lone Peak](/assets/images/Screen%20Shot%202026-12-08%20at%205.55.50%20AM.png)
+![SWE at the Lone Mountain SNOTEL: this season (black, labeled 2027) vs. last season (red) and the median](/assets/images/Screen%20Shot%202026-12-08%20at%205.55.50%20AM.png)
 
 _SWE for Lone Peak: This year vs. last year and climatology_
 
