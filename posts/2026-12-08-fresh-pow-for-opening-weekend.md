@@ -19,7 +19,7 @@ Before getting into the forecast, I just wanted to do a quick update on the stat
 
 ![Snowpack water content as a percent of median, Dec 7](/assets/images/Screen%20Shot%202026-12-08%20at%205.54.40%20AM.png#medium)
 
-![SWE at the Lone Mountain SNOTEL: this season (black, labeled 2027) vs. last season (red) and the median](/assets/images/Screen%20Shot%202026-12-08%20at%205.55.50%20AM.png#medium)
+![SWE at the Lone Mountain SNOTEL: this season (black, labeled 2027) vs. last season (red) and the median](/assets/images/lone_mountain_swe_crop_v2.png)
 
 _SWE for Lone Peak: This year vs. last year and climatology_
 
