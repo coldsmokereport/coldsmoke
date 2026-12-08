@@ -19,13 +19,15 @@ Before getting into the forecast, I just wanted to do a quick update on the stat
 
 ![Snowpack water content as a percent of median, Dec 7](/assets/images/Screen%20Shot%202026-12-08%20at%205.54.40%20AM.png#medium)
 
+_Snowpack water content as a percent of median, Dec 7_
+
 ![SWE at the Lone Mountain SNOTEL: this season (black, labeled 2027) vs. last season (red) and the median](/assets/images/lone_mountain_swe_crop_v2.png)
 
-_SWE for Lone Peak: This year vs. last year and climatology_
+_SWE at the Lone Mountain SNOTEL: this season (black) vs. last season (red) and the median_
 
 **Forecast:** After a pleasant past few days, conditions will quickly turn back to a stormier pattern. Three separate storm systems look to be on track to impact parts of SW Montana through the weekend, just in time for Bridger’s opening!
 
-**Tuesday–Wednesday**: Later today (Tuesday), the first in a series of three trough will begin to impact SW Montana. This first storm should be fairly quick-hitting. The big story with this one will be the wind. A High Wind Warning is currently in effect for the Bridgers with 30–40 MPH westerly winds gusting to 65 MPH+ on ridgelines. Winds should be a little lower by Big Sky but gusts up to 40–50+ MPH are still possible. The peak of the winds should occur during the PM - overnight period.
+**Tuesday–Wednesday**: Later today (Tuesday), the first in a series of three troughs will begin to impact SW Montana. This first storm should be fairly quick-hitting. The big story with this one will be the wind. A High Wind Warning is currently in effect for the Bridgers with 30–40 MPH westerly winds gusting to 65 MPH+ on ridgelines. Winds should be a little lower by Big Sky but gusts up to 40–50+ MPH are still possible. The peak of the winds should occur during the PM - overnight period.
 
 ![](/assets/images/fig_blog_v7_bridger_wind_temp.png)
 
@@ -37,7 +39,7 @@ For snowfall, this first wave likely won’t bring huge accumulations. Right now
 
 _Demo-model snowfall across the Bridgers in a 20 vs. 60 mph west wind_
 
-**Friday–Saturday**: After a brief warm-up on Thursday, another front will move through the region early Friday bringing more snowfall with it. Right now this wave looks a little more promising with higher snowfall totals and a bit less wind. It’s a little too early for specifics on timing for Bridger's opening day Friday, but it could be a good last-chair kind of day
+**Friday–Saturday**: After a brief warm-up on Thursday, another front will move through the region early Friday, bringing more snowfall with it. Right now this wave looks a little more promising with higher snowfall totals and a bit less wind. It’s a little too early for specifics on timing for Bridger's opening day Friday, but it could be a good last-chair kind of day.
 
 **Sunday:** One additional storm may also impact the region on Sunday. I’ll try to have more details on this one once we have a little more clarity after today’s storm.
 
