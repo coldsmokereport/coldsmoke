@@ -5,8 +5,27 @@
   <link href="https://coldsmokereport.com/feed.xml" rel="self"/>
   <link href="https://coldsmokereport.com/"/>
   <id>https://coldsmokereport.com/</id>
-  <updated>2026-12-08T12:00:00Z</updated>
+  <updated>2026-12-10T12:00:00Z</updated>
   <author><name>Trey</name></author>
+  
+  <entry>
+    <title>Bridger Bowl Opening Weekend Snow</title>
+    <link href="https://coldsmokereport.com/posts/bridger-bowl-opening-day-snow/"/>
+    <id>https://coldsmokereport.com/posts/bridger-bowl-opening-day-snow/</id>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <content type="html">&lt;p&gt;This will be a bit of a shorter update, but overall the forecast from Tuesday still looks to be on track. We saw about 1–2 inches at most locations by Wednesday AM from the first quick-hitting wave, and as expected, the bigger story was the wind.&lt;/p&gt;
+&lt;div class=&#34;embed&#34;&gt;&lt;video controls autoplay loop muted playsinline width=&#34;100%&#34;&gt;
+  &lt;source src=&#34;https://coldsmokereport.com/assets/images/loop_sat_radar_hrrr6_202612110400.mp4&#34; type=&#34;video/mp4&#34;&gt;
+&lt;/video&gt;&lt;/div&gt;
+&lt;p&gt;Another cold front and trough will move through in the early morning hours Friday, which is perfect timing for Bridger’s opening day! Overall, it looks like this storm will have a slightly more favorable orographic component for the mountains and I&#39;m expecting about &lt;strong&gt;2–4+ inches&lt;/strong&gt;. The one thing to correct from my Tuesday post is that this will most definitely be a first-chair kind of day, at least at Bridger, since most of the snow will come in the early morning hours. &lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://coldsmokereport.com/assets/images/fig_opening_day_timing_v5.png&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Snow and mid-mountain gust forecasts at Bridger and Big Sky, last four HRRR runs&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;After this we’ll have a brief break but stay in a relatively unsettled pattern. Another &lt;strong&gt;1–3 inches&lt;/strong&gt; Saturday through early Sunday is possible with cold NW&#39;ly flow, but this part is a little more uncertain and can be dependent upon where snow showers set up. The next in our series of storms will then impact SW Montana Sunday PM/early Monday. This next one definitely has more uncertainty, which is to be expected since it is still largely offshore and not within our observing network yet. At this point, another &lt;strong&gt;2–4 inches&lt;/strong&gt; through Monday AM looks like a decent bet, bringing the Thu–early Monday totals up to &lt;strong&gt;5–10+ inches&lt;/strong&gt; for both Bridger and Big Sky. These storms will all be on the colder side so that means lower density snow and the potential for accumulating snow in town (Bozeman) as well.&lt;/p&gt;
+&lt;p&gt;And some further good news is the storms may keep coming even into early to midweek with another potential one on Tuesday. I’ll leave those details for another post sometime this weekend. Enjoy the fresh snow!&lt;/p&gt;
+&lt;p&gt;-Trey&lt;/p&gt;
+</content>
+    <category term="forecast"/><category term="bridger bowl"/><category term="big sky"/><category term="ski"/><category term="snow"/>
+  </entry>
   
   <entry>
     <title>Fresh Pow for Opening Weekend?</title>
@@ -436,29 +455,6 @@
 &lt;p class=&#34;caption&#34;&gt;HRRR forecast, 6 AM–9 PM Friday&lt;/p&gt;
 </content>
     <category term="forecast"/><category term="snow"/><category term="Bridger Bowl"/><category term="Big Sky"/><category term="Bozeman"/><category term="storm"/><category term="winter"/><category term="weather"/>
-  </entry>
-  
-  <entry>
-    <title>An October Surprise? Rain or Snow?</title>
-    <link href="https://coldsmokereport.com/posts/an-october-surprise-rain-or-snow/"/>
-    <id>https://coldsmokereport.com/posts/an-october-surprise-rain-or-snow/</id>
-    <updated>2026-10-20T12:00:00Z</updated>
-    <content type="html">&lt;p&gt;Since the storm potential I mentioned late last week is now closer on the horizon, I&#39;ll provide a few more details with a rundown of the latest model guidance. The storm system is already taking shape off the Pacific coast and will first impact the Southwest U.S. beginning tomorrow into Thursday. There&#39;s actually a decent shot of a somewhat rare severe thunderstorm threat across parts of Southern California, Arizona, and Southern Utah with the SPC issuing a Day 2 enhanced risk outlook centered over Arizona: &lt;a href=&#34;https://www.spc.noaa.gov/&#34;&gt;https://www.spc.noaa.gov/&lt;/a&gt;. This is the kind of southern-track storm that El Niño tends to favor. You can go back and see our first post ever that talked a bit about the southern storm track: &lt;a href=&#34;https://coldsmokereport.com/posts/el-nino-and-bridger-bowl-record-winter/&#34;&gt;https://coldsmokereport.com/posts/el-nino-and-bridger-bowl-record-winter/&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Below is today&#39;s latest GFS model forecast for Thursday into Saturday. The upper-level low and trough across the Pacific coast and Southwest will move northeast towards our region, bringing with it an increased chance of rain beginning Thursday night.&lt;/p&gt;
-&lt;div class=&#34;embed&#34;&gt;&lt;video controls autoplay loop muted playsinline width=&#34;100%&#34;&gt;
-  &lt;source src=&#34;https://coldsmokereport.com/assets/images/loop_storm_ir_2026102012.mp4&#34; type=&#34;video/mp4&#34;&gt;
-&lt;/video&gt;&lt;/div&gt;
-&lt;p&gt;Also, just FYI, the rain/snow colors above are from the GFS&#39;s coarse 0.25° grid. The model&#39;s coarse resolution means it resolves the mountains only as a block averaged across 25 km, which mutes the actual prominence and elevation of the narrow Bridger range. Consequently, the cells around Bridger are actually closer to valley elevation in the model. The forecast is still mountain snow in the late afternoon - evening.&lt;/p&gt;
-&lt;p&gt;The heaviest precipitation will move across the region Friday during the day and into Friday evening. This is one of the rare situations where I&#39;m actually rooting for rain at higher elevations to start. I haven&#39;t had a chance to go up and look myself, but I&#39;ve been concerned about snowfall from the other week faceting on high-elevation, north-facing aspects that get very little sun this time of year. It may get warm enough the next couple of days regardless, but I&#39;d rather be safe than sorry. By Friday PM, rain should change over to snow, heavy at times for the higher elevations. This storm might favor Big Sky a little bit more than the Bridgers due to high initial snow levels.&lt;/p&gt;
-&lt;p&gt;What are we looking at for totals? Both the GFS and European model ensembles are showing 0.5–1.5&amp;quot; of liquid water equivalent. A lot will come down to how quickly the colder air can filter in but right now I think 4–8+ inches of snow at the upper mountain of Big Sky is a decent possibility.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://coldsmokereport.com/assets/images/ENSGEFSDSPL_LMTMT2026102000F240.png&#34; alt=&#34;University of Utah GEFS snowfall plume for Big Sky&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;For Bridger, due to the storm being a bit on the warmer side initially, I&#39;d expect totals to likely be a bit lower, more towards 2–4&amp;quot;+ with higher amounts possible near the ridge.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://coldsmokereport.com/assets/images/ENSGEFSDSPL_BBALP2026102000F240%20%281%29.png&#34; alt=&#34;University of Utah GEFS snowfall plume for Bridger Bowl&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;What about town? Expect mostly rain in Bozeman Friday, around 0.5–1&amp;quot;. The cold air arrives as the moisture is moving out, so snow levels likely won&#39;t reach the valley floor until things are close to winding down late Friday night. If the moisture hangs around longer, a slushy coating Saturday morning is possible, but I&#39;m not expecting much. (Yes, I remember last time 🙃. I&#39;ll be watching the high-resolution models for any sign of the cold air arriving early.)&lt;/p&gt;
-&lt;p&gt;I&#39;ll keep you all updated as the storm gets within range of the higher-resolution short range models. Thanks for checking in!&lt;/p&gt;
-&lt;p&gt;-Trey&lt;/p&gt;
-</content>
-    <category term="forecast"/>
   </entry>
   
 </feed>
