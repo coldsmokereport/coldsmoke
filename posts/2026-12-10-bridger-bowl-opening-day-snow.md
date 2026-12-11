@@ -1,5 +1,5 @@
 ---
-title: Bridger Bowl Opening Day Snow
+title: Bridger Bowl Opening Weekend Snow
 date: 2026-12-10
 tags:
   - forecast
@@ -7,7 +7,7 @@ tags:
   - big sky
   - ski
   - snow
-draft: true
+draft: false
 email: true
 description: ''
 image: ''
@@ -25,7 +25,7 @@ Another cold front and trough will move through in the early morning hours Frida
 
 _Snow and mid-mountain gust forecasts at Bridger and Big Sky, last four HRRR runs_.
 
-After this we’ll have a brief break but stay in a relatively unsettled pattern. Another **1–3 inches** Saturday through early Sunday is possible with cold NW'ly flow, but this part is a little more uncertain and can be dependent upon where snow showers set up. The next in our series of storms will then impact SW Montana Sunday PM/early Monday. This next one definitely has more uncertainty, which is to be expected since it is still largely offshore and not within our observing network yet. At this point, another **2–4 inches** through Monday AM looks like a decent bet, bringing the Thu–early Monday totals up to **5–10 inches** for both Bridger and Big Sky. These storms will all be on the colder side so that means lower density snow and the potential for accumulating snow in town (Bozeman) as well.
+After this we’ll have a brief break but stay in a relatively unsettled pattern. Another **1–3 inches** Saturday through early Sunday is possible with cold NW'ly flow, but this part is a little more uncertain and can be dependent upon where snow showers set up. The next in our series of storms will then impact SW Montana Sunday PM/early Monday. This next one definitely has more uncertainty, which is to be expected since it is still largely offshore and not within our observing network yet. At this point, another **2–4 inches** through Monday AM looks like a decent bet, bringing the Thu–early Monday totals up to **5–10+ inches** for both Bridger and Big Sky. These storms will all be on the colder side so that means lower density snow and the potential for accumulating snow in town (Bozeman) as well.
 
 And some further good news is the storms may keep coming even into early to midweek with another potential one on Tuesday. I’ll leave those details for another post sometime this weekend. Enjoy the fresh snow!
 
