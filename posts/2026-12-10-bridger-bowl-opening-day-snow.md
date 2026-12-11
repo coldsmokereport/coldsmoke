@@ -17,6 +17,8 @@ Apologies for the delays in updating, work has been quite busy. This will be sho
 
 Another cold front and trough will move through overnight in the early morning hours Friday, which is perfect timing for Bridger’s opening day! Overall, it looks like this storm will have a slightly more favorable orographic component for Bridger and am expecting about 2–4+ inches. The one thing to correct from my Tuesday post, is that this will most definitely be a first chair kind of day, since most of the snow will come in the early morning hours. 
 
+![](/assets/images/fig_opening_day_timing_v5.png)
+
 After this we’ll have a brief break but stay in a relatively unsettled pattern. An inch or so Saturday through early Sunday before the next in our series of storms impacts SW Montana. This next one definitely has more uncertainty, which is to be expected since it is still largely offshore and not within our observing network yet. I think another 2–4 inches is a decent bet at this time through Monday AM bringing the Thu–early Monday totals up to 4–8 inches. The good news is the storms may keep coming even into early-mid week with another potential one on Tuesday. I’ll leave those details for another post sometime this weekend. Enjoy the fresh snow!
 
 -Trey
