@@ -21,7 +21,7 @@ Note, this snow likely will not show up at the SNOTEL sites and may also not be 
   <source src="%BASE%/assets/images/loop_sat_radar_hrrr7_202612120320_i00z_bigsky.mp4" type="video/mp4">
 </video>
 
-Totals by tomorrow’s first chair: I'm going a little out on a limb with this one vs. any of the model guidance, but **5–10 inches at Bridger** (near the ridge could have higher totals). **1–3+ inches at Big Sky** (_if_ a band sets up like at Bridger then we'll get the "+").
+Totals by tomorrow’s first chair: I'm going a little out on a limb with this one vs. any of the model guidance, but I'm going with **5–10 inches at Bridger** (near the ridge could have higher totals) and **1–3+ inches at Big Sky** (_if_ a band sets up like at Bridger then we'll get the "+").
 
 Sunday PM – Monday is still looking good as well for a potential powder day, so if you can’t get out for tomorrow’s fresh snow, there will be plenty more opportunities!
 
