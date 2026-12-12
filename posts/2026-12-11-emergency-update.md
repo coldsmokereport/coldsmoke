@@ -18,7 +18,7 @@ Remember those weekend snow showers that I talked about in the previous post? We
 Note, this snow likely will not show up at the SNOTEL sites and may also not be fully captured by Bridger’s snow boards. Cold smoke / low density often is undercounted by instruments, so just be aware of that. Note that this isn’t currently affecting Big Sky but that’s not to say a band can’t also set up there. Bridger traditionally, though, does better with this type of cold NW flow setup. Temperatures near crest level are right in the optimal 'dendritic growth zone' (−12 to −18 °C). Combined with favorable moisture and flow, this allows those perfect dendrite snowflakes to form in mass quantities due to orographic enhancement right in that region.
 
 <video controls autoplay loop muted playsinline width="100%">
-  <source src="%BASE%/assets/images/loop_sat_radar_hrrr6_202612110400.mp4" type="video/mp4">
+  <source src="%BASE%/assets/images/loop_sat_radar_hrrr7_202612120320_i00z_bigsky" type="video/mp4">
 </video>
 
 Totals by tomorrow’s first chair: **4–8 inches at Bridger.**
