@@ -5,8 +5,30 @@
   <link href="https://coldsmokereport.com/feed.xml" rel="self"/>
   <link href="https://coldsmokereport.com/"/>
   <id>https://coldsmokereport.com/</id>
-  <updated>2026-12-11T12:00:00Z</updated>
+  <updated>2026-12-13T12:00:00Z</updated>
   <author><name>Trey</name></author>
+  
+  <entry>
+    <title>Powder for days</title>
+    <link href="https://coldsmokereport.com/posts/powder-for-days/"/>
+    <id>https://coldsmokereport.com/posts/powder-for-days/</id>
+    <updated>2026-12-13T12:00:00Z</updated>
+    <content type="html">&lt;p&gt;Wow, what a day yesterday and opening weekend overall at Bridger Bowl (BBC provides iykyk 🙌)! And a big thanks to ski patrol at both of our mountains for getting terrain open! I’ve heard things are also quite good for early season up at Big Sky.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://coldsmokereport.com/assets/images/IMG_1196%20Large.jpeg&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;Friday night’s storm definitely snuck up on me, and I’m lucky I checked in on things around 6–7pm. A couple of things that jumped out to me immediately: The first inch or 2 was accumulating quickly (low density), this was outperforming even the most aggressive models (HRRR), and we were in an ideal environment for dendritic growth (cold smoke) with cold, moist WNW flow. In the animation below, you can see that there really weren’t a ton of radar returns over Bridger considering the amount of precipitation we saw. This is because the nearest radars are in Great Falls and Billings; because of the Earth’s curvature and the radar beams’ slight slant upward, by the time they reach Bozeman, they’re scanning pretty high in the atmosphere. This causes radar to often miss shallower precipitation.&lt;/p&gt;
+&lt;p&gt;This is where cloud tops can also help along with other observations. What you’ll notice in the animation below is that the cloud tops really began to shallow (blue -&amp;gt; white colors) on Saturday AM. During this period, Alpine stopped getting much new snow. However, near the ridgeline still saw an additional 4–6”. As the precipitation shallowed, the radar could no longer detect it. Also, once the clouds shallowed, the snow formed lower and closer to the ridgeline, so less of it drifted down the mountain to Alpine and the base.&lt;/p&gt;
+&lt;div class=&#34;embed&#34;&gt;&lt;video controls autoplay loop muted playsinline width=&#34;100%&#34;&gt;
+  &lt;source src=&#34;https://coldsmokereport.com/assets/images/coldsmoke_case_loop_v2.mp4&#34; type=&#34;video/mp4&#34;&gt;
+&lt;/video&gt;&lt;/div&gt;
+&lt;p&gt;Sunday/Monday forecast: The good news is that the storms keep coming! The active storm pattern continues as another trough drops in from our WNW beginning today into the overnight hours. The NWS has issued a Winter Storm Warning: “Total snow accumulations 2 to 5 inches  up to pass level, with amounts up to and over 12 inches over the higher peaks, including the Bridger Bowl Ski area. Winds gusting as high as 40 mph.” Pretty neat to see them mention Bridger; not sure how many times I’ve seen that before. And the text for the Warning up near Big Sky: “Heavy snow expected. Total snow accumulations 2 to 6 inches up to pass level, with 6 to 12 inches over the higher peaks. Winds gusting as high as 40 mph.”&lt;/p&gt;
+&lt;p&gt;I&#39;m fairly confident in the floor for this storm, but the upper end of the forecast is more uncertain. As you can see below, the HRRR (our short range high res model) is showing quite a bit more snow than the other models, though it has trended downwards some. This model is able to resolve our terrain and local interactions a bit better at times, but definitely isn’t perfect. Currently most of the model guidance is indicating at least 3–5” at Bridger Bowl and 2–3” at Big Sky through Monday’s close. The storm will have favorable temperatures once again with −12 to −14 °C at 700 mb (a bit above the ridgeline). This means we should expect low density snow again (15–20:1 ratios), however the wind could lessen this just a bit (fracturing of crystals = more compaction) compared to Friday night. The snow that falls during the day on Monday will be a bit higher density as things warm, so we may see smaller, more rimed crystals and a slightly upside down snowpack. &lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://coldsmokereport.com/assets/images/fig_models_hrrr2_v2.png&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;Snow (top) and model water (bottom) since 5 AM Sunday at Bridger Bowl and Big Sky, by model, including the last two HRRR runs.&lt;/p&gt;
+&lt;p&gt;Overall for the forecast I’m expecting &lt;strong&gt;5–10”+ at Bridger&lt;/strong&gt; and &lt;strong&gt;2–6”+ at Big Sky&lt;/strong&gt; through Monday afternoon. I think today will be a last chair kind of day with 2–4” possible at Bridger by closing. Monday should be a first chair day. Thanks for reading and enjoy!&lt;/p&gt;
+&lt;p&gt;-Trey&lt;/p&gt;
+</content>
+    <category term="forecast"/><category term="snow"/><category term="bridger bowl"/><category term="big sky"/>
+  </entry>
   
   <entry>
     <title>Emergency Update</title>
@@ -432,28 +454,6 @@
 &lt;p&gt;-Trey&lt;/p&gt;
 </content>
     <category term="forecast"/><category term="snow"/><category term="squall"/><category term="bridger"/><category term="big sky"/>
-  </entry>
-  
-  <entry>
-    <title>Friday Storm Recap</title>
-    <link href="https://coldsmokereport.com/posts/storm-recap/"/>
-    <id>https://coldsmokereport.com/posts/storm-recap/</id>
-    <updated>2026-10-25T12:00:00Z</updated>
-    <content type="html">&lt;p&gt;&lt;strong&gt;The Good&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Overall, the forecasts for Bridger and Bozeman seemed to verify pretty close to expectations. Three to four inches of snow in the Bridgers verified on the upper end of the 2–4&amp;quot; forecast. In town, we saw that quicker transition to snow which led to some snowfall accumulations on grassy surfaces.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;The Bad&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Unfortunately for Big Sky skiers, the storm didn&#39;t turn out quite as well as I had originally anticipated. Snowfall totals were about 3–4&amp;quot; on the mid-upper mountains, which was at the low end or slightly less than the 4–8&amp;quot; forecasted. Just a quick fyi that the SNOTEL looks like it underestimated snowfall accumulation, so the tracker is likely low biased currently.&lt;/p&gt;
-&lt;p&gt;First, I&#39;ll add that as I had previously put in my first post disclaimer, I will be wrong at times :D. Admittedly, as primarily a Bridger skier, I&#39;m still learning a bit of the nuances with Big Sky snowfall. This is one I probably could have foreseen, but it&#39;s all a learning process. So what happened?&lt;/p&gt;
-&lt;p&gt;Several of the models seem to have a persistent high bias in precipitation, at least for these early season storms thus far. This problem seemed to be two-fold in this case. On Friday, the post frontal part of the storm (northerly flow) that favors Bridger vs. Big Sky set up hours earlier than the models had it. The other cause behind the high precipitation bias (especially in the medium to long range forecasts) is the inability of the models to properly resolve the complex terrain around Big Sky. The highest resolution model we have, the High-Resolution Rapid Refresh (HRRR), is a short term forecast model (forecasts available out to 48 hours). Its resolution is 3 km, whereas the Global models used for medium to long range forecasts typically only have about 9 km resolution or worse. This means that topography in the model shows up as blocks (with peaks often too low) versus the true dynamic, jagged nature of terrain.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://coldsmokereport.com/assets/images/terrain_shadow_3d_blocky.png&#34; alt=&#34;&#34; title=&#34;Real mountains vs. model mountains&#34; /&gt;&lt;/p&gt;
-&lt;p&gt;Why does this matter for Big Sky and Lone Peak? To the north sit the very prominent Spanish Peaks. In the HRRR, Lone Peak tops out at 8,900 ft instead of 11,166 ft, and the Spanish Peaks at 9,550 ft instead of 11,015 ft. When the wind comes from the north it can lead to enhanced precipitation over the Spanish Peaks. This, however, puts Big Sky into a &amp;quot;shadow&amp;quot; effect where there can be localized subsidence and/or precipitation depletion by the upstream Spanish Peaks. This is flow dependent, but in the case of Friday&#39;s system this seemed to be one of the biggest culprits. If the models can&#39;t properly resolve the terrain, though, they can&#39;t fully capture that shadow effect.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://coldsmokereport.com/assets/images/terrain_transect.png&#34; alt=&#34;&#34; title=&#34;Model vs. Terrain cross section&#34; /&gt;&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;North-to-south slice over the Spanish Peaks into Big Sky and up Lone Peak. Tan = real terrain, blue = HRRR&#39;s terrain, arrow = north wind.&lt;/p&gt;
-&lt;p&gt;The Utah downscaled model ensembles that I sometimes post are an attempt to correct for the coarse model resolution. Often increasing precipitation totals with expected orographic enhancements, however, in the case of Big Sky / Lone Mountain, northerly flow actually results in a rain shadow effect, which the downscaling does not capture.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Looking Ahead&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;I haven&#39;t had a chance to look at this next week&#39;s forecast much yet, however, it does look like a potential weak storm could bring a couple inches of mountain snow Monday PM through Tuesday. I&#39;ll try to have a more detailed forecast tomorrow if it looks like anything of note.&lt;/p&gt;
-</content>
-    <category term="forecast"/><category term="bridger"/><category term="big sky"/><category term="snow"/><category term="ski"/><category term="storm"/>
   </entry>
   
 </feed>
