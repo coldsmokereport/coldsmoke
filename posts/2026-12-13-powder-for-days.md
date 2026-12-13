@@ -26,6 +26,8 @@ Sunday/Monday forecast: The good news is that the storms keep coming! The active
 
 I think the floor for this storm is pretty confident but the upper end of the forecast is more uncertain. As you can see below, the HRRR (our short range high res model) is showing quite a bit more snow than the other models, though it has trended downwards some. This model is able to resolve our terrain and local interactions a bit better at times, but definitely isn’t perfect. Currently most of the model guidance is indicating at least 4–5” at Bridger Bowl and 2-3” at Big Sky through Monday’s close. The storm will have favorable temperatures once again with -12 to -14ºC at 700 mb (a bit about Ridgeline). This means we should expect low density snow again (15 - 20:1 ratios), however the wind could lessen this just a bit (fracturing of crystals = more compaction) compared to Friday night. The snow that falls during the day on Monday will be a bit higher density as things warm, so we may see smaller, more rimed crystals and a slightly upside down snowpack. 
 
+![](/assets/images/fig_models_hrrr2_v2.png)
+
 Overall for the forecast I’m expecting 5–10”+ at Bridger and 2-6”+ at Big Sky through Monday afternoon. I think today will be a last chair kind of day with 2–4” possible at Bridger by closing. Thanks for reading and enjoy!
 
 -Trey
