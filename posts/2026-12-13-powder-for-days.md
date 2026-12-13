@@ -12,11 +12,11 @@ description: ''
 image: ''
 ---
 
-Wow, what a day yesterday and opening weekend overall at Bridger Bowl! And a big thanks to ski patrol at both of our mountains for getting terrain open! I’ve heard things are also quite good for early season up at Big Sky.
+Wow, what a day yesterday and opening weekend overall at Bridger Bowl (BBC provides iykyk 🙌)! And a big thanks to ski patrol at both of our mountains for getting terrain open! I’ve heard things are also quite good for early season up at Big Sky.
 
 ![](/assets/images/IMG_1196%20Large.jpeg)
 
-Friday night’s storm definitely snuck up on me, and I’m lucky I checked in on things around 6–7pm. A couple of things that jumped out to me immediately: The first inch or 2 was accumulating quickly (low density), this was outperforming even the most aggressive models (HRRR), and we were in an ideal environment for dendritic growth (cold smoke) with cold, moist WNW flow. In the animation below, you can see that there really weren’t a ton of radar returns over Bridger considering the amount of precipitation we saw. This is because the nearest radars are in Great Falls and Bllings; because of the Earth’s curvature and the radar beams’ slight slant upward, by the time they reach Bozeman, they’re scanning pretty high in the atmosphere. This causes radar to often miss shallower precipitation. 
+Friday night’s storm definitely snuck up on me, and I’m lucky I checked in on things around 6–7pm. A couple of things that jumped out to me immediately: The first inch or 2 was accumulating quickly (low density), this was outperforming even the most aggressive models (HRRR), and we were in an ideal environment for dendritic growth (cold smoke) with cold, moist WNW flow. In the animation below, you can see that there really weren’t a ton of radar returns over Bridger considering the amount of precipitation we saw. This is because the nearest radars are in Great Falls and Billings; because of the Earth’s curvature and the radar beams’ slight slant upward, by the time they reach Bozeman, they’re scanning pretty high in the atmosphere. This causes radar to often miss shallower precipitation. 
 
 This is where cloud tops can also help along with other observations. What you’ll notice in the animation below is that the cloud tops really began to shallow (blue -> white colors) on Saturday AM. During this period, Alpine stopped getting much new snow. However, near the ridgeline still saw an additional 4–6”. As the precipitation shallowed, the radar could no longer detect it. Also, once the clouds shallowed, the snow formed lower and closer to the ridgeline, so less of it drifted down the mountain to Alpine and the base.
 
