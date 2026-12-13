@@ -6,9 +6,9 @@ tags:
   - snow
   - bridger bowl
   - big sky
-draft: true
+draft: false
 email: true
-description: ''
+description: More snow for the mountains through early this week!
 image: ''
 ---
 
@@ -32,6 +32,6 @@ I'm fairly confident in the floor for this storm, but the upper end of the forec
 
 _Snow (top) and model water (bottom) since 5 AM Sunday at Bridger Bowl and Big Sky, by model, including the last two HRRR runs._
 
-Overall for the forecast I’m expecting 5–10”+ at Bridger and 2–6”+ at Big Sky through Monday afternoon. I think today will be a last chair kind of day with 2–4” possible at Bridger by closing. Monday should be a first chair day. Thanks for reading and enjoy!
+Overall for the forecast I’m expecting **5–10”+ at Bridger** and **2–6”+ at Big Sky** through Monday afternoon. I think today will be a last chair kind of day with 2–4” possible at Bridger by closing. Monday should be a first chair day. Thanks for reading and enjoy!
 
 -Trey
