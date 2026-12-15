@@ -29,6 +29,7 @@ import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
@@ -71,7 +72,7 @@ def public_posts() -> list[dict]:
             "date": date,
             "email": meta.get("email") is not False,
             "body": build.absolutize(body, config.BASE_URL_ABS),
-            "url": f"{config.BASE_URL_ABS}/posts/{slug}/",
+            "url": f"{config.BASE_URL_ABS}/posts/{urllib.parse.quote(slug)}/",   # CMS keeps non-ASCII (…, ñ) in slugs
         })
     posts.sort(key=lambda p: (p["date"], p["slug"]), reverse=True)
     return posts
