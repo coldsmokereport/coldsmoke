@@ -192,7 +192,6 @@ def jinja_env(base: str) -> Environment:
         base_abs=config.BASE_URL_ABS,
         site_title=config.SITE_TITLE,
         home_title=config.HOME_TITLE,
-        landing_nav=[(lp["slug"], lp["nav"]) for lp in config.LANDING_PAGES],
         site_tagline=config.SITE_TAGLINE,
         site_author=config.SITE_AUTHOR,
         site_description=config.SITE_DESCRIPTION,
@@ -289,7 +288,8 @@ def build_site(base: str, skip_data: bool = False):
 
     # "The lookout": season-to-date snowfall vs the station median, per resort
     lookout, lk_season, lk_through = [], "", ""
-    for r in tracker["resorts"].values():
+    page_by_resort = {lp["resort"]: lp["slug"] for lp in config.LANDING_PAGES}
+    for key, r in tracker["resorts"].items():
         cur = r["current"]
         # percent of the median season-to-date (same basis as the tracker chart)
         end_dowy = cur["start_dowy"] + len(cur["cumulative_in"]) - 1
@@ -297,6 +297,7 @@ def build_site(base: str, skip_data: bool = False):
                           if cur["cumulative_in"] else 0)
         lookout.append({
             "name": r["name"],
+            "page": page_by_resort.get(key),  # forecast page, linked from the name
             "total": round(cur["total_in"]),
             "pct": round(100 * cur["total_in"] / median_to_date)
                    if median_to_date else None,
@@ -373,7 +374,8 @@ def build_site(base: str, skip_data: bool = False):
         write(out / lp["slug"] / "index.html",
               env.get_template("forecast.html").render(
                   page=meta, body=body, latest=matches[0] if matches else None,
-                  earlier=matches[1:6], look=look, lk_through=lk_through,
+                  earlier=matches[1:6], look=look, lp=lp,
+                  resort_name=tracker["resorts"][lp["resort"]]["name"], lk_through=lk_through,
                   lk_season=lk_season, sb=sidebar, page_path=f"{lp['slug']}/"))
         dated_paths.append((f"{lp['slug']}/",
                             matches[0]["date"].isoformat() if matches else None))

@@ -42,8 +42,7 @@
 
 <nav class="sitenav" aria-label="Site">
   <a href="{{ base }}/">Home</a>
-  {% for slug, label in landing_nav %}<a href="{{ base }}/{{ slug }}/">{{ label }}</a>
-  {% endfor %}  <a href="{{ base }}/tracker/">Season tracker</a>
+  <a href="{{ base }}/tracker/">Season tracker</a>
   <a href="{{ base }}/climatology/">Climatology</a>
   <a href="{{ base }}/archive/">Archive</a>
   <a href="{{ base }}/about/">About</a>
@@ -81,7 +80,7 @@
       <h2 class="sb-head">The lookout</h2>
       <ul class="sb-list">
         {% for r in sb.lookout %}
-        <li><span>{{ r.name }}</span>
+        <li>{% if r.page %}<a href="{{ base }}/{{ r.page }}/">{{ r.name }}</a>{% else %}<span>{{ r.name }}</span>{% endif %}
             <span class="sb-date">{{ r.total }}″{% if r.pct %} · {{ r.pct }}%{% endif %}</span></li>
         {% endfor %}
       </ul>
