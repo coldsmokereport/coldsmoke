@@ -7,9 +7,9 @@ tags:
   - bridger bowl
   - rime
   - big sky
-draft: true
+draft: false
 email: true
-description: ''
+description: Recap of weekend totals, riming, and today's storm
 image: ''
 ---
 
