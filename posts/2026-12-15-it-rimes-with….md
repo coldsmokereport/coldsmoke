@@ -34,3 +34,8 @@ So why do objects get coated with ice during supercooled water scenarios but it 
 **Forecast:** The final storm within our active pattern from the past week or so will be arriving today. Another strong front will push through Southwest MT late AM into the early afternoon hours. This will bring a quick 1–2 hour burst of snowfall and strong winds associated with it as well (be prepared for less than ideal conditions (visibility) on the upper mountains (and potential lift holds) during this period. I’d expect 1–3 inches of snow in this initial band at Big Sky and Bridger.
 
 ![](/assets/images/fig_blog_windwater_bigsky_v3.png)
+
+The trickier part of the forecast comes this evening. We're looking at a setup that has some similarities to Friday night's surprise. However, I don't think all of the ingredients are coming together quite as well for a big overnight dump, but it's something to keep an eye on. Temperatures look similarly cold (near dendritic growth zone) with sufficient moisture and flow from the WNW-NW. However, flow is a bit on the stronger side this time (maybe too strong initially?) and the overall evirontment looks more stable. Regardless, some of the high res models are indicating a possibility of some bands setting up, so I think an additional 1–4 inches are possible after close today at Bridger (1–2 inches at Big Sky). Thanks for reading, and as always, feel free to ask any questions in the comments.
+
+
+-Trey
