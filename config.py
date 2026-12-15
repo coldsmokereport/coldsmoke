@@ -20,6 +20,14 @@ BASE_URL_ABS = "https://coldsmokereport.com"
 CUSTOM_DOMAIN = "coldsmokereport.com"
 
 # ===== Link previews / search =====
+# Browser-tab / Google title for the homepage (link-preview cards keep SITE_TITLE).
+HOME_TITLE = "Bridger Bowl & Big Sky Snow Forecast | The Cold Smoke Report"
+# Permanent forecast pages: always show the newest post carrying one of `tags`.
+# Evergreen text lives in pages/<slug>.md (not rendered as a plain page). Add a Big Sky entry the same way.
+LANDING_PAGES = [
+    {"slug": "bridger-bowl-forecast", "resort": "bridger",
+     "tags": ["bridger bowl", "bridger"], "nav": "Bridger forecast"},
+]
 # Fallback image for link-preview cards (a post uses its own first image instead).
 # Regenerate with make_social_card.py.
 SOCIAL_IMAGE = "assets/social-card.png"

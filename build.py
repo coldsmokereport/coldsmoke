@@ -119,6 +119,34 @@ def first_image(body_html: str) -> str:
     return ""
 
 
+# Places named in a post's <title> come from its tags.
+SEO_TITLE_MAX = 60
+SEO_PLACES = (("Bridger Bowl", {"bridger bowl", "bridger"}), ("Big Sky", {"big sky"}))
+
+
+def make_seo_title(meta: dict, title: str, tags: list) -> str:
+    """Browser-tab / Google title. The headline on the page stays `title`.
+
+    'Powder for days' + tags {bridger bowl, big sky, forecast}
+      -> 'Powder for days — Bridger Bowl & Big Sky Snow Forecast'
+    Frontmatter `seo_title:` overrides. Titles that already name a place, and
+    posts with no place tag, keep the old '<title> — <site>' form.
+    """
+    if meta.get("seo_title"):
+        return meta["seo_title"]
+    tagset = {str(t).lower() for t in tags}
+    places = [name for name, keys in SEO_PLACES if tagset & keys]
+    low = title.lower()
+    if not places or "bridger" in low or "big sky" in low:
+        return f"{title} — {config.SITE_TITLE}"
+    # Longest suffix that keeps the title within Google's ~60-character display,
+    # stepping down: both places + Forecast -> both places -> first place.
+    kinds = ["Snow Forecast", "Snow"] if "forecast" in tagset else ["Snow"]
+    options = [f"{title} — {' & '.join(places)} {k}" for k in kinds]
+    options += [f"{title} — {places[0]} {k}" for k in kinds] if len(places) > 1 else []
+    return next((o for o in options if len(o) <= SEO_TITLE_MAX), options[-1])
+
+
 def load_posts(base: str = config.BASE_URL) -> list[dict]:
     posts = []
     for path in sorted(config.POSTS_DIR.glob("*.md")):
@@ -139,6 +167,8 @@ def load_posts(base: str = config.BASE_URL) -> list[dict]:
             "title": meta.get("title", m.group(2).replace("-", " ").title()),
             "date": date,
             "tags": meta.get("tags") or [],
+            "seo_title": make_seo_title(meta, meta.get("title", m.group(2).replace("-", " ").title()),
+                                        meta.get("tags") or []),
             "body": body,
             "excerpt": make_excerpt(body),
             # Link-preview card: frontmatter `description:` / `image:` win,
@@ -161,6 +191,8 @@ def jinja_env(base: str) -> Environment:
         base=base,
         base_abs=config.BASE_URL_ABS,
         site_title=config.SITE_TITLE,
+        home_title=config.HOME_TITLE,
+        landing_nav=[(lp["slug"], lp["nav"]) for lp in config.LANDING_PAGES],
         site_tagline=config.SITE_TAGLINE,
         site_author=config.SITE_AUTHOR,
         site_description=config.SITE_DESCRIPTION,
@@ -206,12 +238,15 @@ def build_feed(env: Environment, posts: list[dict]) -> str:
         entries=entries, feed_updated=feed_updated, escape=html.escape)
 
 
-def build_sitemap(env: Environment, posts: list[dict], page_paths: list[str]) -> str:
+def build_sitemap(env: Environment, posts: list[dict], page_paths: list[str],
+                  dated_paths: list[tuple[str, str]] = ()) -> str:
     """Posts plus the main pages; month/tag listings are left out as duplicates."""
     latest = posts[0]["date"].isoformat() if posts else None
     urls = [{"loc": f"{config.BASE_URL_ABS}/", "lastmod": latest}]
     urls += [{"loc": f"{config.BASE_URL_ABS}/posts/{p['slug']}/",
               "lastmod": p["date"].isoformat()} for p in posts]
+    urls += [{"loc": f"{config.BASE_URL_ABS}/{path}", "lastmod": lastmod}
+             for path, lastmod in dated_paths]
     urls += [{"loc": f"{config.BASE_URL_ABS}/{path}", "lastmod": None}
              for path in page_paths]
     return env.get_template("sitemap.xml").render(urls=urls)
@@ -305,7 +340,10 @@ def build_site(base: str, skip_data: bool = False):
 
     # Standalone pages
     page_paths = ["tracker/", "climatology/", "archive/"]
+    landing_slugs = {lp["slug"] for lp in config.LANDING_PAGES}
     for path in sorted(config.PAGES_DIR.glob("*.md")):
+        if path.stem in landing_slugs:  # rendered below by forecast.html
+            continue
         meta, body = parse_markdown_file(path, base)
         write(out / path.stem / "index.html",
               env.get_template("page.html").render(
@@ -324,9 +362,25 @@ def build_site(base: str, skip_data: bool = False):
               climo=climo, figures=config.CLIMO_FIGURES, sb=sidebar,
               page_path="climatology/"))
 
+    # Permanent forecast pages (newest post with a matching tag)
+    dated_paths = []
+    for lp in config.LANDING_PAGES:
+        keys = {t.lower() for t in lp["tags"]}
+        matches = [p for p in posts if keys & {str(t).lower() for t in p["tags"]}]
+        meta, body = parse_markdown_file(config.PAGES_DIR / f"{lp['slug']}.md", base)
+        look = next((x for x in lookout
+                     if x["name"] == tracker["resorts"][lp["resort"]]["name"]), None)
+        write(out / lp["slug"] / "index.html",
+              env.get_template("forecast.html").render(
+                  page=meta, body=body, latest=matches[0] if matches else None,
+                  earlier=matches[1:6], look=look, lk_through=lk_through,
+                  lk_season=lk_season, sb=sidebar, page_path=f"{lp['slug']}/"))
+        dated_paths.append((f"{lp['slug']}/",
+                            matches[0]["date"].isoformat() if matches else None))
+
     # Feed, assets, housekeeping
     write(out / "feed.xml", build_feed(env, posts))
-    write(out / "sitemap.xml", build_sitemap(env, posts, page_paths))
+    write(out / "sitemap.xml", build_sitemap(env, posts, page_paths, dated_paths))
     write(out / "robots.txt",
           f"User-agent: *\nDisallow: /admin/\n\nSitemap: {config.BASE_URL_ABS}/sitemap.xml\n")
     copy_tree(config.STATIC_DIR, out / "assets")

@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block title %}{{ page.seo_title or (page.title ~ " — " ~ site_title) }}{% endblock %}
+{% block description %}{{ page.description }}{% endblock %}
+{% block og_title %}{{ page.title }}{% endblock %}
+{% block og_image %}{{ (latest.image if latest else '') or social_image }}{% endblock %}
+{% block content %}
+<h2 class="page-heading">{{ page.title }}</h2>
+{% if latest %}
+<p class="page-lede">Updated with every forecast discussion. Latest: {{ latest.date|datefmt("%A, %B %-d") }}.</p>
+<article class="post">
+  <header class="post-head">
+    <p class="post-date">{{ latest.date|datefmt("%A, %B %-d, %Y") }}</p>
+    <h3 class="post-title"><a href="{{ base }}/posts/{{ latest.slug }}/">{{ latest.title }}</a></h3>
+  </header>
+  <div class="post-body">
+    <p>{{ latest.description }}</p>
+    {% if latest.image %}<p><a href="{{ base }}/posts/{{ latest.slug }}/"><img src="{{ latest.image }}" alt="Figure from the latest forecast post"></a></p>{% endif %}
+    <p><a href="{{ base }}/posts/{{ latest.slug }}/">Read the full forecast →</a></p>
+  </div>
+</article>
+{% else %}
+<p class="page-lede">No forecast posted yet this season.</p>
+{% endif %}
+
+{% if look %}
+<p class="page-disclaimer">{{ lk_season }} season so far{% if lk_through %} (through {{ lk_through }}){% endif %}:
+<strong>{{ look.total }}″</strong>{% if look.pct is not none %}, {{ look.pct }}% of the median to date{% endif %}.
+SNOTEL station totals run ~30% below ski-area measurements. <a href="{{ base }}/tracker/">Season tracker →</a></p>
+{% endif %}
+
+<div class="post-body">{{ body|safe }}</div>
+
+{% if earlier %}
+<section class="more-posts">
+  <h2 class="more-head">Earlier forecasts</h2>
+  <ul class="more-list">
+    {% for p in earlier %}
+    <li>
+      <p class="post-date">{{ p.date|datefmt("%A, %B %-d, %Y") }}</p>
+      <a class="more-title" href="{{ base }}/posts/{{ p.slug }}/">{{ p.title }}</a>
+      {% if p.excerpt %}<p class="more-excerpt">{{ p.excerpt }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+<p class="older-link"><a href="{{ base }}/tags/bridger bowl/">All Bridger Bowl posts →</a></p>
+{% endif %}
+{% endblock %}

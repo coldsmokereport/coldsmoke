@@ -1,10 +1,20 @@
 {% extends "base.html" %}
-{% block title %}{{ post.title }} — {{ site_title }}{% endblock %}
+{% block title %}{{ post.seo_title }}{% endblock %}
 {% block description %}{{ post.description }}{% endblock %}
 {% block og_type %}article{% endblock %}
 {% block og_title %}{{ post.title }}{% endblock %}
 {% block og_image %}{{ post.image or social_image }}{% endblock %}
-{% block head %}<meta property="article:published_time" content="{{ post.date.isoformat() }}">{% endblock %}
+{% block head %}<meta property="article:published_time" content="{{ post.date.isoformat() }}">
+<script type="application/ld+json">
+{{ {"@context": "https://schema.org", "@type": "BlogPosting",
+    "headline": post.title, "description": post.description,
+    "datePublished": post.date.isoformat(),
+    "image": [post.image or social_image],
+    "author": {"@type": "Person", "name": site_author, "url": base_abs ~ "/about/"},
+    "publisher": {"@type": "Organization", "name": site_title, "url": base_abs ~ "/"},
+    "mainEntityOfPage": base_abs ~ "/posts/" ~ post.slug ~ "/",
+    "keywords": post.tags | join(", ")} | tojson }}
+</script>{% endblock %}
 {% block content %}
 <article class="post">
   <header class="post-head">

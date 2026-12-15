@@ -42,7 +42,8 @@
 
 <nav class="sitenav" aria-label="Site">
   <a href="{{ base }}/">Home</a>
-  <a href="{{ base }}/tracker/">Season tracker</a>
+  {% for slug, label in landing_nav %}<a href="{{ base }}/{{ slug }}/">{{ label }}</a>
+  {% endfor %}  <a href="{{ base }}/tracker/">Season tracker</a>
   <a href="{{ base }}/climatology/">Climatology</a>
   <a href="{{ base }}/archive/">Archive</a>
   <a href="{{ base }}/about/">About</a>
