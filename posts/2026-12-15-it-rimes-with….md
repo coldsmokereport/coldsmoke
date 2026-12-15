@@ -27,7 +27,7 @@ As the post title suggests, I wanted to start off talking about riming, since I 
 
 ![](/assets/images/blog_rime_crystals_v5.png)
 
-_Snow crystals with no rime, light rime and heavy rime, and my goggles after the riming on Monday. Snow crystal photos: Kenneth G. Libbrecht, SnowCrystals.com._
+_Snow crystals with no rime, light rime and heavy rime, and my goggles after the droplets freezing on Monday. Snow crystal photos: Kenneth G. Libbrecht, SnowCrystals.com._
 
 So why do objects get coated with ice during supercooled water scenarios but it doesn’t snow? Well the supercooled droplets will freeze almost instantly when they come in contact with an object (like your goggles). What’s needed, though, is an “impact” trigger. This is where wind comes in, and so does skiing, since your own speed increases the rate of riming on your goggles/body. If there’s no wind, you’re likely going to see far less riming on trees/lifts. You can also check pilot reports, as this is something that makes pilots quite wary. They also saw moderate riming/icing between 7k–17k ft yesterday in the early afternoon hours. TLDR: if it’s cloudy/foggy, the ridge temperatures are about 10–30 ºF with little or no snow, and there’s some wind, definitely look out for riming.
 
@@ -35,6 +35,6 @@ So why do objects get coated with ice during supercooled water scenarios but it 
 
 ![](/assets/images/fig_blog_windwater_both_v5.png)
 
-The trickier part of the forecast comes this evening. We're looking at a setup that has some similarities to Friday night's surprise. However, I don't think all of the ingredients are coming together quite as well for a big overnight dump, but it's something to keep an eye on. Temperatures look similarly cold (near dendritic growth zone) with sufficient moisture and flow from the WNW-NW. However, flow is a bit on the stronger side this time (maybe too strong initially?) and the overall environment looks more stable. Regardless, some of the high res models are indicating a possibility of some bands setting up, so I think an additional 1–4 inches are possible after close today at Bridger (1–2 inches at Big Sky). Thanks for reading, and as always, feel free to ask any questions in the comments.
+The trickier part of the forecast comes this evening. We're looking at a setup that has some similarities to Friday night's surprise. However, I don't think all of the ingredients are coming together quite as well for a big overnight dump, but it's something to keep an eye on. Temperatures look similarly cold (near the temperature range where snowflakes grow most effectively) with sufficient moisture and flow from the WNW-NW. However, flow is a bit on the stronger side this time (maybe too strong initially?) and the overall environment looks more stable. Regardless, some of the high-res models are indicating a possibility of some bands setting up, so I think an additional 1–4 inches are possible after close today at Bridger (1–2 inches at Big Sky). Thanks for reading, and as always, feel free to ask any questions in the comments.
 
 -Trey
