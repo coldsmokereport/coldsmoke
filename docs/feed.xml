@@ -5,8 +5,28 @@
   <link href="https://coldsmokereport.com/feed.xml" rel="self"/>
   <link href="https://coldsmokereport.com/"/>
   <id>https://coldsmokereport.com/</id>
-  <updated>2026-12-15T12:00:00Z</updated>
+  <updated>2026-12-17T12:00:00Z</updated>
   <author><name>Trey</name></author>
+  
+  <entry>
+    <title>Snow Squall Warning and the Week Ahead</title>
+    <link href="https://coldsmokereport.com/posts/snow-squall-warning-and-the-week-ahead/"/>
+    <id>https://coldsmokereport.com/posts/snow-squall-warning-and-the-week-ahead/</id>
+    <updated>2026-12-17T12:00:00Z</updated>
+    <content type="html">&lt;p&gt;I’m sure many across the valley were a little surprised when they received the emergency notifications on their phones this past Tuesday. A snow squall associated with the &lt;a href=&#34;https://coldsmokereport.com/posts/it-rimes-with%E2%80%A6/&#34;&gt;frontal band&lt;/a&gt; led the NWS to issue a Snow Squall Warning. Because squalls like this typically produce only an inch or 2 of snow, which is below Winter Weather Advisory and Winter Storm Warning criteria (and are short-lived and cover a small area), the National Weather Service about 8 years ago decided to introduce Snow Squall Warnings to cover such scenarios. Further, these events have been blamed for numerous interstate pileups, prompting the need for better warnings. One example is a ~30-vehicle pileup on I-90 near Billings in Feb 2021 that was blamed on a sudden snow squall (&lt;a href=&#34;https://www.nbcnews.com/news/us-news/two-people-injured-30-vehicle-crash-montana-n1259099&#34;&gt;NBC&lt;/a&gt;). &lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Warning criteria:&lt;/strong&gt; visibility ¼ mi or less in snow or blowing snow, gusty winds, and sub-freezing roads or a flash freeze. A warning usually lasts 30–60 min and is drawn as a polygon that follows the squall, like a severe thunderstorm warning.&lt;/p&gt;
+&lt;p&gt;As shown by the loop below, this one certainly verified:&lt;/p&gt;
+&lt;div class=&#34;embed&#34;&gt;&lt;video controls autoplay loop muted playsinline width=&#34;100%&#34;&gt;
+  &lt;source src=&#34;https://coldsmokereport.com/assets/images/loop_snow_squall_202612151530_1940_v2.mp4&#34; type=&#34;video/mp4&#34;&gt;
+&lt;/video&gt;&lt;/div&gt;
+&lt;p&gt;&lt;strong&gt;Forecast:&lt;/strong&gt; Looking ahead, we continue to be in a relatively active pattern. An &lt;a href=&#34;https://coldsmokereport.com/posts/atmospheric-review/&#34;&gt;atmospheric river&lt;/a&gt; event will impact parts of the Pacific Northwest this weekend. This will be a bit weaker than some of our previous ones, so it won’t penetrate inland quite as effectively. Regardless, I would expect windy conditions on the mountains, especially up near ridgelines. Passing snow showers are likely as well, though accumulations shouldn’t be more than a few inches here and there with each moisture surge. The next big storm is on tap for early next week (likely late Sunday into Monday). It’s too far out to get into the details, but almost all model guidance is giving us a fairly decent shot at substantial snowfall accumulations (&amp;gt;4 inches at Bridger and Big Sky). Below are some of the potential outcomes at this time, so you can see the floor is set reasonably well but the upper end is where things are far more uncertain.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://coldsmokereport.com/assets/images/fig_blog_models_fri_wed_v2.png&#34; alt=&#34;Model snow and water forecasts, Friday–Tuesday, Bridger and Big Sky&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;Model snowfall (top) and water (bottom), in inches since 5 AM Friday, for Bridger Bowl and Big Sky. Thick lines are ensemble medians, with shading for the 10th–90th percentile range. Thin lines are single runs, and dashed lines are AI models. Purple lines are European models and green lines are American models.&lt;/p&gt;
+&lt;p&gt;I’ll keep an eye on this one and try to have a more detailed update sometime this weekend. Appreciate all of the love the past couple of weeks - it motivates me to try and post more, so thank you for that.&lt;/p&gt;
+&lt;p&gt;-Trey&lt;/p&gt;
+</content>
+    <category term="forecast"/><category term="big sky"/><category term="bridger bowl"/><category term="snow"/><category term="bozeman"/><category term="weather"/>
+  </entry>
   
   <entry>
     <title>It Rimes with…</title>
@@ -467,19 +487,6 @@
 &lt;p&gt;-Trey&lt;/p&gt;
 </content>
     <category term="forecast"/><category term="snow"/><category term="bridger bowl"/><category term="big sky"/><category term="bozeman"/><category term="weather"/>
-  </entry>
-  
-  <entry>
-    <title>Recap, Season Check-in, and Looking Ahead</title>
-    <link href="https://coldsmokereport.com/posts/recap-season-check-in-and-looking-ahead/"/>
-    <id>https://coldsmokereport.com/posts/recap-season-check-in-and-looking-ahead/</id>
-    <updated>2026-10-28T12:00:00Z</updated>
-    <content type="html">&lt;p&gt;Monday PM&#39;s storm finally came in as a favorable snowfall producer for Big Sky! Totals generally ranged from 3–6 inches, with the Bridgers on the lower end.&lt;/p&gt;
-&lt;p&gt;A reader comment (always feel free to comment and ask questions; I&#39;ll answer as I&#39;m able) prompted me to dig into the following question: How are we doing for the season so far? Based on the nearby SNOTEL stations, we&#39;ve seen about 21&amp;quot; at Bridger and 9&amp;quot; at Big Sky. For Big Sky that&#39;s right around the median. Bridger is near the 90th percentile, largely thanks to the storm a couple of weeks ago. However, as many are aware, most of that snow melted out about a week ago, so current snow depths are only a few to ~7 inches. That&#39;s near median at Bridger and a bit below at Big Sky.&lt;/p&gt;
-&lt;p&gt;It’s important to note that this early in the season, a single big storm or a dry spell can swing these numbers dramatically, so don&#39;t read too much into them.&lt;/p&gt;
-&lt;p&gt;Looking ahead, the good news is another storm is on tap for Sunday through Monday. Details are still uncertain, but I&#39;ll aim to have a forecast out Thursday PM or Friday AM.&lt;/p&gt;
-</content>
-    <category term="forecast"/><category term="snow"/><category term="big sky"/><category term="bridger"/><category term="storm"/>
   </entry>
   
 </feed>
