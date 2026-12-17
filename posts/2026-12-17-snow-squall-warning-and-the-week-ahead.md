@@ -1,0 +1,25 @@
+---
+title: Snow Squall Warning and the Week Ahead
+date: 2026-12-17
+tags:
+  - forecast
+  - big sky
+  - bridger bowl
+  - snow
+  - bozeman
+  - weather
+draft: true
+email: true
+description: ''
+image: ''
+---
+
+I’m sure many across the valley were a little surprised when they received the emergency notifications on their phones this past Tuesday. A snow squall associated with the frontal band (Tuesday post) led to the issuance of the warning. Because squalls like this typically only produce an inch or 2 of snow, which is below Winter Weather Advisory and Winter Storm Warning criteria (and are typically short lived / impact smaller region), the National Weather Service about 8 years ago decided to introduce Snow Squall Warnings to cover such scenarios. Further, these events have been blamed for numerous interstate pileups prompting the need for better warnings. On example is a \~30-vehicle pileup on I-90 near Billings in Feb 2021 that was blamed on a sudden snow squall (NBC). 
+
+**Criteria:** visibility ¼ mi or less in snow or blowing snow, gusty winds, and sub-freezing roads or a flash freeze. A warning usually lasts 30–60 min and is drawn as a polygon that follows the squall, like a severe thunderstorm warning.
+
+As shown by the loop below, this one certainly verified.
+
+**Forecast:** Looking ahead, we continue to be in a relatively active pattern. An atmospheric river event () will impact parts of the Pacific Northwest this weekend. This will be a bit weaker than some of our previous ones, so it won’t penetrate inland quite as effectively. Regardless, though, I would expect windy conditions on the mountains especially up near ridgelines. Passing snow shower are likely as well, though, accumulations shouldn’t be more than an inch or 2 here and there. The next big storm is on tap for early next week. It’s too far out to get into the details, but almost all model guidance is giving us a fairly decent shot at substantial snowfall accumulations (>4 inches). I’ll keep an eye on this one and try to have a more detailed update some time this weekend. Below are some of the potential outcomes as this time, so you can see the floor is set reasonably well but the upper end is where things are far more uncertain. Appreciate all of the love the past couple of weeks - it motivates me to try and post more, so thank you for that.
+
+-Trey
