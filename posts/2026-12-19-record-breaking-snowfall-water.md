@@ -14,7 +14,7 @@ description: Huge water content in the past 24 hours at Bridger
 image: ''
 ---
 
-UPDATE SUNDAY AM: Just want to get this to the top of the post. An [avalanche warning](https://forecast.weather.gov/showsigwx.php?warnzone=MTZ320&warncounty=MTC031&firewxzone=MTZ123&local_place1=11%20Miles%20WSW%20Wilsall%20MT&product1=Avalanche+Warning&lat=45.9193&lon=-110.8655) is in effect. Please don't mess around. This is a historic level event. I'd also expect significantly delayed openings up at Bridger today.
+UPDATE SUNDAY AM: Just want to get this to the top of the post. An [Avalanche Warning](https://www.mtavalanche.com/) is in effect for the Bridger Range through 6 AM Monday. Avalanche danger is HIGH on all slopes; avoid slopes steeper than 30° and the runout zones below them. This is a historic level event. I'd also expect significantly delayed openings up at Bridger today.
 
 Apologies for not posting any updates over the past couple of days. It’s been quite a wild one! I’ve unfortunately been out of service and skiing a random mountain range along the UT/ID border. This is definitely not the first time I’ve left town and an epic storm proceeded to follow 😂. I’ll be sure to let you all know next time :). I'll get more into it below, but at least preliminary numbers look like this was one of the "wettest" storms at Bridger in recent history. I know you all care more about the SW Montana weather/forecast but I'm going to share a quick vid/pic.
 
