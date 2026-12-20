@@ -8,13 +8,13 @@ tags:
   - big sky
   - snow
   - atmospheric river
-draft: true
+draft: false
 email: true
 description: Huge water content in the past 24 hours at Bridger
 image: ''
 ---
 
-Apologies for not posting any updates over the past couple of days. It’s been quite a wild one! I’ve unfortunately been out of service and skiing a random mountain range along the UT/ID border. This is definitely not the first time I’ve left town and an epic storm proceeded to follow 😂. I’ll be sure to let you all know next time :). I'll get more into it below, but at least preliminary numbers look like this was one of the "wettest" storms at Bridger in recent history. I know you all care more about the SW Montana weather/forecast but am going to share a quick vid/pic.
+Apologies for not posting any updates over the past couple of days. It’s been quite a wild one! I’ve unfortunately been out of service and skiing a random mountain range along the UT/ID border. This is definitely not the first time I’ve left town and an epic storm proceeded to follow 😂. I’ll be sure to let you all know next time :). I'll get more into it below, but at least preliminary numbers look like this was one of the "wettest" storms at Bridger in recent history. I know you all care more about the SW Montana weather/forecast but I'm going to share a quick vid/pic.
 
 ![Sunset over snowy hills along the Utah–Idaho border](/assets/images/IMG_1270_web.jpg)
 
