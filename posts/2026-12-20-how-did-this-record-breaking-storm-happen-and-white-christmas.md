@@ -14,7 +14,7 @@ description: Why the Bridgers got nearly 4 inches of water, plus the Christmas o
 image: ''
 ---
 
-How did we get a Sierra level atmospheric river event in the Bridgers? While we often get remnants of atmospheric rivers, it’s rare to get the full fledged moisture and effects. To produce here, these events often also need a [lifting mechanism](https://journals.ametsoc.org/doi/10.1175/MWR-D-19-0278.1) (in addition to just the wind forcing up and over the mountains). For this weekend’s event we had both the moisture with the atmospheric river and a stalled frontal boundary directly over the Bridgers. The boundary allowed for sufficient convergence and pooling of the moisture along the boundary to create sort of a double effect promoting precipitation generation. Why did it go so big? It’s rare to have a boundary in a storm like this stalled for as long as it was. Also, this was a very narrow focused region - +- 20-40 miles made all of the difference.
+How did we get a Sierra level atmospheric river event in the Bridgers? While we often get remnants of atmospheric rivers, it’s rare to get the full fledged moisture and effects. To produce here, these events often also need a [lifting mechanism](https://journals.ametsoc.org/doi/10.1175/MWR-D-19-0278.1) (in addition to just the wind forcing up and over the mountains). For this weekend’s event we had both the moisture with the atmospheric river and a stalled frontal boundary directly over the Bridgers. The boundary allowed for sufficient convergence and pooling of the moisture along the boundary to create sort of a double effect promoting precipitation generation. Why did it go so big? It’s rare to have a boundary in a storm like this stalled for as long as it was. Also, this was a very narrow focused region where +- 20-40 miles made all of the difference.
 
 The map below shows the estimated water that fell (rain plus melted snow) on the left and snowfall on the right. Everything that fell at Bridger was snow, so its number is the snow water equivalent (SWE), or how deep the water would be if you melted it all. At Bridger Bowl it was just shy of 4 inches, truly exceptional for a \~36 hour period. About 3 inches of that fell in 24 hours, the most on Bridger's board since public records began in 2021. Also, you can really see how much effect orography/terrain plays in these events. Water went from about 0.5" at the airport to almost 4" at Bridger, roughly 8 times as much in about 12 miles. You can also see how close Big Sky was but sadly just barely missed out with much higher totals just to the north in the Spanish Peaks. 
 
@@ -26,7 +26,7 @@ Finally, Bridger got about 8 times what the main Euro run showed, and more than 
 
 ![](/assets/images/fig_blog_swe_forecast_four_12Z_v2_light.jpg)
 
-_Water in the new snow, Friday 5 PM to Sunday midday. Upper left: what fell. Others: forecasts from Friday morning's Euro, HRRR and wettest Euro ensemble member._
+_Water content of the new snow, Friday 5 PM to Sunday midday. Upper left: observations. Others: forecasts from Friday morning's Euro, HRRR and wettest Euro ensemble member._
 
 Why didn’t Bridger open today? I can’t speak for them, however, this amount of water content + winds makes for a very dangerous avalanche condition. Dense snow like this especially with wind forms more cohesive slabs much more quickly. These slabs are often what forms the “top avalanche layer”. Alternatively, if the snow were less dense then it requires more wind to become a more cohesive slab and/or it can blow away, sublimate, etc. This is a historic event with little precedent for how far avalanche paths may potentially run when triggered. All of Bridger Bowl sits below avalanche terrain and all of the mid-mountain lifts are technically in run out zones. 
 
@@ -41,8 +41,8 @@ Looking ahead to Christmas, we should quickly warm back up by Thursday before an
 
 ![](/assets/images/fig_blog_xmas_mtn_v3.png)
 
-_Mid-mountain forecast for Bridger Bowl and Big Sky: high and low temperatures, new snow (lines show the low-to-high range) and strongest afternoon gust (Lone Peak for Big Sky)._
+_Mid-mountain forecast for Bridger Bowl and Big Sky: high and low temperatures, new snow (lines show the low-to-high range) and strongest PM gust (Lone Peak for Big Sky)._
 
-Thanks again for reading and all of the feedback! Don’t forget to subscribe if you want email notifications and feel free to drop any questions in the comments.
+Thanks again for reading and all of the feedback! Don’t forget to subscribe if you want email notifications, and feel free to drop any questions in the comments.
 
 -Trey
