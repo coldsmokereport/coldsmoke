@@ -1,5 +1,5 @@
 ---
-title: How Did This Record-Breaking Storm Happen? And White Christmas?
+title: How Did This Record-Breaking Storm Happen? And a White Christmas?
 date: 2026-12-20
 tags:
   - forecast
@@ -8,7 +8,7 @@ tags:
   - record
   - big sky
   - atmospheric river
-draft: true
+draft: false
 email: true
 description: Why the Bridgers got nearly 4 inches of water, plus the Christmas outlook.
 image: ''
