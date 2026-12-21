@@ -26,7 +26,7 @@ Finally, Bridger got about 8 times what the main Euro run showed, and more than 
 
 ![](/assets/images/fig_blog_swe_forecast_four_12Z_v2_light.jpg)
 
-_Water content of the new snow, Friday 5 PM to Sunday midday. Upper left: observations. Others: forecasts from Friday morning's Euro, HRRR and wettest Euro ensemble member._
+_Water content of the new snow, Friday 5 PM to Sunday midday. Upper left: observations. Others: forecasts from Friday morning's Euro, HRRR and wettest Euro ensemble member. Disclosure: some AI/ML methods were used for the precipitation grid._
 
 Why didn’t Bridger open today? I can’t speak for them, however, this amount of water content + winds makes for a very dangerous avalanche condition. Dense snow like this especially with wind forms more cohesive slabs much more quickly. These slabs are often what forms the “top avalanche layer”. Alternatively, if the snow were less dense then it requires more wind to become a more cohesive slab and/or it can blow away, sublimate, etc. This is a historic event with little precedent for how far avalanche paths may potentially run when triggered. All of Bridger Bowl sits below avalanche terrain and all of the mid-mountain lifts are technically in run out zones. 
 
