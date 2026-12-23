@@ -10,7 +10,7 @@ tags:
   - snowfall
 draft: true
 email: true
-description: ''
+description: A look at our above average snowpack and what it means for the rest of winter
 image: ''
 ---
 
@@ -22,7 +22,7 @@ As I’m sure most can tell from the [tracker](https://coldsmokereport.com/track
 
 _Snowfall since Oct 1 (top) and water in the snowpack (bottom) at Bridger Bowl and Big Sky through Dec 21 (solid line), compared with normal (dashed line), the middle half of past winters (dark gray) and 80% of winters (light gray). Snowpack water is from Brackett Creek SNOTEL (Bridger) and Lone Mountain SNOTEL (Big Sky)._
 
-If we look at SNOTEL snowpack water as percent of normal from Nov 15–Dec 21, you can really see that just 1 or 2 events separate most of the differences between Bridger Bowl and Big Sky. Bridger saw far more SWE and snowfall from this past weekend’s [atmospheric river event](https://coldsmokereport.com/posts/how-did-this-record-breaking-storm-happen-and-white-christmas/) and that really just came down to luck with where the frontal boundary was stalled out (over the Bridgers). Also, the other big difference was the Oct 10–11 storm that produced much more snow at Bridger (14" vs. 4"), however, most of that SWE melted off by late Oct (except for high-elevation, north-facing slopes). Big Sky has certainly had their share of storms that produced bigger than Bridger but none stand out quite as much as the atmospheric river. 
+If we look at SNOTEL snowpack water as percent of normal from Nov 15–Dec 21, you can really see that just 1 or 2 events separate most of the differences between Bridger Bowl and Big Sky. Bridger saw far more SWE and snowfall from this past weekend’s [atmospheric river event](https://coldsmokereport.com/posts/how-did-this-record-breaking-storm-happen-and-white-christmas/) and that really just came down to luck with where the frontal boundary was stalled out (over the Bridgers). Also, the other big difference was the Oct 10–11 storm that produced much more snow at Bridger (14" vs. 4"), however, most of that SWE melted off by late Oct (except for high-elevation, north-facing slopes). Big Sky has certainly had their share of storms that produced more than Bridger but none stand out quite as much as the atmospheric river. 
 
 <video controls autoplay loop muted playsinline width="100%">
   <source src="%BASE%/assets/images/anim_A2_season_map_fill.mp4" type="video/mp4">
