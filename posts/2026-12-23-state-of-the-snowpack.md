@@ -8,7 +8,7 @@ tags:
   - climatology
   - el nino
   - snowfall
-draft: true
+draft: false
 email: true
 description: A look at our above average snowpack and what it means for the rest of winter
 image: ''
