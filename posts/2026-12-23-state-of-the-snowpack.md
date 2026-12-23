@@ -24,7 +24,7 @@ _Snowfall since Oct 1 (top) and water in the snowpack (bottom) at Bridger Bowl a
 
 If we look at SNOTEL snowpack water as percent of normal from Nov 15–Dec 21, you can really see that just 1 or 2 events separate most of the differences between Bridger Bowl and Big Sky. Bridger saw far more SWE and snowfall from this past weekend’s [atmospheric river event](https://coldsmokereport.com/posts/how-did-this-record-breaking-storm-happen-and-white-christmas/) and that really just came down to luck with where the frontal boundary was stalled out (over the Bridgers). Also, the other big difference was the Oct 10–11 storm that produced much more snow at Bridger (14" vs. 4"), however, most of that SWE melted off by late Oct (except for high-elevation, north-facing slopes). Big Sky has certainly had their share of storms that produced more than Bridger but none stand out quite as much as the atmospheric river. 
 
-<video controls autoplay loop muted playsinline width="100%">
+&#60;video controls autoplay loop muted playsinline style="width:50%; min-width:280px; margin:0 auto;">
   <source src="%BASE%/assets/images/anim_A2_season_map_fill.mp4" type="video/mp4">
 </video>
 _Snowpack water as a percent of normal for the date, Nov 15 to Dec 21. Dots are SNOTEL stations and the shading is filled in between them. The bottom panel follows Brackett Creek (Bridger) and Lone Mountain (Big Sky)._
