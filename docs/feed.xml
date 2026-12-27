@@ -5,8 +5,29 @@
   <link href="https://coldsmokereport.com/feed.xml" rel="self"/>
   <link href="https://coldsmokereport.com/"/>
   <id>https://coldsmokereport.com/</id>
-  <updated>2026-12-23T12:00:00Z</updated>
+  <updated>2026-12-27T12:00:00Z</updated>
   <author><name>Trey</name></author>
+  
+  <entry>
+    <title>Surprise Powder Day</title>
+    <link href="https://coldsmokereport.com/posts/surprise-powder-day/"/>
+    <id>https://coldsmokereport.com/posts/surprise-powder-day/</id>
+    <updated>2026-12-27T12:00:00Z</updated>
+    <content type="html">&lt;p&gt;I did warn you all in my last post, things do tend to overproduce when I’m out of town :D. Maybe I’ll add a blue light indicator on the website like in town so you all know when storms are more likely to overproduce. Both Bridger and Big Sky should ski great today with 3–4 inches of fresh snow at Big Sky and 5–7 inches up near Bridger for a nice bluebird-type powder day. The snow isn’t cold smoke but also should be lighter than the very dense cream from the atmospheric river event last weekend. Enjoy it out there because the medium to long range forecasts are still skewing towards the drier side vs. climatology for the next week-plus. While this doesn’t mean we can’t see storms and precipitation, it does mean the pattern is skewed away from what we had in early to mid-December where multiple sizable storms were impacting the region each week.&lt;/p&gt;
+&lt;p&gt;If you&#39;re heading into the backcountry, avalanche danger is Considerable in the Bridgers, the Madison Range and the southern Gallatins.&lt;/p&gt;
+&lt;p&gt;Monday and Tuesday should be dry once again and become progressively warmer. Highs should increase back into the 20s to 30s on the mountains and Bozeman will be up solidly in the 40s by mid-week. Small refreshers are possible from late Wednesday on, and the next best chance at a more sizable storm is next weekend. The NWS and the European model loop below are showing a potentially longer Wed–Fri snow event along the Idaho border. The NWS odds of 6&amp;quot;+ are 80% at West Yellowstone and 20% at Big Sky (which is a bit higher than the current model guidance).&lt;/p&gt;
+&lt;div class=&#34;embed&#34;&gt;&lt;video controls autoplay loop muted playsinline width=&#34;100%&#34;&gt;
+  &lt;source src=&#34;https://coldsmokereport.com/assets/images/loop_week_2026122700_mon1.mp4&#34; type=&#34;video/mp4&#34;&gt;
+&lt;/video&gt;&lt;/div&gt;
+&lt;p class=&#34;caption&#34;&gt;European model from Monday morning to Sunday morning, Jan 3: snow (blue), rain (green) and the jet stream (tan). The bottom strip is the European ensemble&#39;s snow so far, with the middle forecast as the line and 80% of forecasts in the shading.&lt;/p&gt;
+&lt;p&gt;While there&#39;s no big storm in sight, this morning showed a small one can still surprise and produce! As you can see from the model projections below, some of the ensemble members are more aggressive with the weekend storms. Also, the AI models (both GFS/European) are a bit more aggressive with a ridge-busting trough moving through and higher snowfall totals. This is a bit different from the deterministic (non-AI) American and European models that show any storm undercutting the ridge with the bulk of it moving farther south though the European still gets about 5 inches to Big Sky. It&#39;s far too early to make any predictions but the possibility is at least there.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://coldsmokereport.com/assets/images/fig_blog_models_week_mon1.png&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;Forecast snow (top) and water (bottom) from 5 AM Monday to 5 AM Sunday, Jan 3. Thick lines are the middle ensemble forecast, shading covers 80% of each ensemble, and dashed lines are the AI models.&lt;/p&gt;
+&lt;p&gt;Even though I’m out of town, I’ll try to keep a little closer eye on things so another one like this AM doesn’t sneak up on us. Thanks for reading and enjoy the snow!&lt;/p&gt;
+&lt;p&gt;-Trey&lt;/p&gt;
+</content>
+    <category term="forecast"/><category term="bridger bowl"/><category term="big sky"/><category term="ski"/><category term="snowfall"/><category term="bozeman"/>
+  </entry>
   
   <entry>
     <title>State of the Snowpack</title>
@@ -441,72 +462,6 @@
 &lt;p&gt;-Trey&lt;/p&gt;
 </content>
     <category term="forecast"/><category term="snow"/><category term="bridger bowl"/><category term="big sky"/><category term="ski"/><category term="bozeman"/>
-  </entry>
-  
-  <entry>
-    <title>Pattern Change</title>
-    <link href="https://coldsmokereport.com/posts/pattern-change/"/>
-    <id>https://coldsmokereport.com/posts/pattern-change/</id>
-    <updated>2026-11-11T12:00:00Z</updated>
-    <content type="html">&lt;p&gt;The good news is the breakdown in the ridging, which has had a stranglehold on the northwest U.S., appears to finally be within reach! A little sooner than model guidance had indicated previously, a “ridge-busting” trough will coincide with a weak cold front moving through over the weekend. This will likely be a mostly dry storm, but it helps set us up for next week.&lt;/p&gt;
-&lt;div class=&#34;embed&#34;&gt;&lt;video controls autoplay loop muted playsinline width=&#34;100%&#34;&gt;
-  &lt;source src=&#34;https://coldsmokereport.com/assets/images/pattern_change_v2_2026111100.mp4&#34; type=&#34;video/mp4&#34;&gt;
-&lt;/video&gt;&lt;/div&gt;
-&lt;p class=&#34;caption&#34;&gt;ECMWF ensemble 500-mb pattern. Red = ridge, blue = trough.&lt;/p&gt;
-&lt;p&gt;The second, wetter storm, the one initially highlighted in my previous post, was originally thought to come all in one piece. However, the models have been showing that offshore low now coming in a few waves, and there’s still a great deal of uncertainty in the timing and amounts.  The European model suite (ensemble and AI) has a slightly earlier start on Monday afternoon-evening, whereas the GEFS ensembles have the storm arriving on Tuesday (and GFS single run even later). The GEFS ensembles were previously showing as early as Monday AM in earlier runs over the weekend, hence why I think there’s still a large uncertainty and low confidence in this forecast. Below are some of the SWE (Snowfall water equivalent) numbers from the models. Generally about 0.1&amp;quot; of SWE equates to 1&amp;quot; of snow, however, there are many different factors. For example, &lt;em&gt;cold smoke&lt;/em&gt; often has very little water (0.05&amp;quot; or less for 1&amp;quot; of snow) and more air.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://coldsmokereport.com/assets/images/snow_timing_v2.png&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
-&lt;p class=&#34;caption&#34;&gt;Forecast water per 12 hours, Nov 13–20. Ensemble rows show the average of their members.&lt;/p&gt;
-&lt;p&gt;Hopefully by the end of the week, once we get within the ~5 day sweet spot for predictability improvements, the details will be a little more certain. I won’t make a forecast yet given the uncertainties; however, I will give you all the model predicted outputs, so do with that as you wish :)&lt;/p&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-  &lt;th&gt;&lt;/th&gt;
-  &lt;th&gt;Bridger&lt;/th&gt;
-  &lt;th&gt;Big Sky&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
-&lt;tbody&gt;
-&lt;tr&gt;
-  &lt;td&gt;ECMWF ensemble, middle value&lt;/td&gt;
-  &lt;td&gt;0.54&amp;quot; → &lt;strong&gt;0.56&amp;quot;&lt;/strong&gt;&lt;/td&gt;
-  &lt;td&gt;0.59&amp;quot; → &lt;strong&gt;0.51&amp;quot;&lt;/strong&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-  &lt;td&gt;GEFS ensemble, middle value&lt;/td&gt;
-  &lt;td&gt;0.22&amp;quot; → &lt;strong&gt;0.28&amp;quot;&lt;/strong&gt;&lt;/td&gt;
-  &lt;td&gt;0.44&amp;quot; → &lt;strong&gt;0.49&amp;quot;&lt;/strong&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-  &lt;td&gt;ECMWF AI ensemble, middle value&lt;/td&gt;
-  &lt;td&gt;0.50&amp;quot; → &lt;strong&gt;0.58&amp;quot;&lt;/strong&gt;&lt;/td&gt;
-  &lt;td&gt;0.65&amp;quot; → &lt;strong&gt;0.80&amp;quot;&lt;/strong&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-  &lt;td&gt;ECMWF single run&lt;/td&gt;
-  &lt;td&gt;0.77&amp;quot; → &lt;strong&gt;0.85&amp;quot;&lt;/strong&gt;&lt;/td&gt;
-  &lt;td&gt;0.52&amp;quot; → &lt;strong&gt;0.73&amp;quot;&lt;/strong&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-  &lt;td&gt;ECMWF AI single run&lt;/td&gt;
-  &lt;td&gt;0.42&amp;quot; → &lt;strong&gt;1.20&amp;quot;&lt;/strong&gt;&lt;/td&gt;
-  &lt;td&gt;0.64&amp;quot; → &lt;strong&gt;1.46&amp;quot;&lt;/strong&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-  &lt;td&gt;GFS single run&lt;/td&gt;
-  &lt;td&gt;0.65&amp;quot; → &lt;strong&gt;1.46&amp;quot;&lt;/strong&gt;&lt;/td&gt;
-  &lt;td&gt;0.53&amp;quot; → &lt;strong&gt;1.73&amp;quot;&lt;/strong&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-  &lt;td&gt;NOAA AI (AIGFS) single run&lt;/td&gt;
-  &lt;td&gt;0.76&amp;quot; → &lt;strong&gt;0.43&amp;quot;&lt;/strong&gt;&lt;/td&gt;
-  &lt;td&gt;1.21&amp;quot; → &lt;strong&gt;0.80&amp;quot;&lt;/strong&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
-&lt;p&gt;&lt;em&gt;Yesterday&#39;s (Tuesday) PM model run SWE totals vs. today&#39;s (bold, Wednesday) AM models&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;-Trey&lt;/p&gt;
-</content>
-    <category term="forecast"/><category term="snow"/><category term="bridger bowl"/><category term="big sky"/><category term="storm"/>
   </entry>
   
 </feed>
