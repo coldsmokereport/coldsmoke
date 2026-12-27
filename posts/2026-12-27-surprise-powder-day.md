@@ -18,7 +18,7 @@ I did warn you all in my last post, things do tend to overproduce when I’m out
 
 If you're heading into the backcountry, avalanche danger is Considerable in the Bridgers, the Madison Range and the southern Gallatins.
 
-Monday and Tuesday should be dry once again and become progressively warmer. Highs should increase back into the 20s to 30s on the mountains and Bozeman will be up solidly in the 40s by mid-week. Small refreshers are possible from late Wednesday on, and the next best chance at a more sizable storm is next weekend. The NWS and the European model loop below are showing a potentially longer Wed–Fri snow event along the Idaho border. Its odds of 6"+ are 80% at West Yellowstone and 20% at Big Sky.
+Monday and Tuesday should be dry once again and become progressively warmer. Highs should increase back into the 20s to 30s on the mountains and Bozeman will be up solidly in the 40s by mid-week. Small refreshers are possible from late Wednesday on, and the next best chance at a more sizable storm is next weekend. The NWS and the European model loop below are showing a potentially longer Wed–Fri snow event along the Idaho border. The NWS odds of 6"+ are 80% at West Yellowstone and 20% at Big Sky (which is a bit higher than the current model guidance).
 
 <video controls autoplay loop muted playsinline width="100%">
   <source src="%BASE%/assets/images/loop_week_2026122700_mon1.mp4" type="video/mp4">
