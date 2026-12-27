@@ -20,6 +20,10 @@ If you're heading into the backcountry, avalanche danger is Considerable in the 
 
 Monday and Tuesday should be dry once again and become progressively warmer. Highs should increase back into the 20s to 30s on the mountains and Bozeman will be up solidly in the 40s by mid-week. Small refreshers are possible after Wednesday on, and the next best potential sizable storm is likely next weekend. 
 
+<video controls autoplay loop muted playsinline width="100%">
+  <source src="%BASE%/assets/images/loop_week_2026122700_mon1.mp4" type="video/mp4">
+</video>
+
 Although no big storm in sight, though this morning showed a small one can still surprise and produce! As you can see from the model projections below, some of the ensemble members are more aggressive with the weekend storms. Also the AI models (both GFS/European) are a bit more aggressive with a ridge busting trough moving through and higher snowfall totals. This is a bit different from the determinisitic (non-AI) American and European models that show any storm undercutting the ridge with the bulk of it moving farther south. It's far too early to make any predictions but the possibility is at least there.
 
 ![](/assets/images/fig_blog_models_week_mon1.png)
