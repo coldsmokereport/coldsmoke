@@ -8,7 +8,7 @@ tags:
   - ski
   - snowfall
   - bozeman
-draft: true
+draft: false
 email: true
 description: A surprise 5–7 inches at Bridger, and a look at the drier week ahead
 image: ''
