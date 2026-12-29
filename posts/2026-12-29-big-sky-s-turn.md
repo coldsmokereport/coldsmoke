@@ -9,7 +9,7 @@ tags:
   - bozeman
 draft: true
 email: true
-description: ''
+description: Atmospheric river slams California; Big Sky gets some dense spillover snow
 image: ''
 ---
 
@@ -27,9 +27,9 @@ Although the brunt of the moisture and precipitation will be to our south and we
 
 ![](/assets/images/fig_blog_storm_trend_v1.png)
 
-Because of the wind, I’d expect higher snow densities, and thus am expecting a dense 2–5+ inches at Big Sky. Farther north in the Bridgers, totals will likely be less, up to around an inch or so. There’s a small outside chance of more indicated by the GEFS (American model) ensemble spread, but this seems lower probability right now, and if anyone’s likely to come out bigger or surprise in this case I think it’d be Big Sky.
+Because of the wind, I’d expect higher snow densities, and thus am expecting a dense 2–5+ inches at Big Sky. Farther north in the Bridgers, totals will likely be less, up to around an inch or so. There’s a small outside chance of more indicated by the American ensemble (GEFS) spread, but this seems lower probability right now, and if anyone’s likely to come out bigger or surprise in this case I think it’d be Big Sky.
 
-**Model (snow, inches)**_, Wed 5 AM to Fri 5 AM, from Monday evening and overnight model runs_ (table assumes typical density).
+_Model (snow, inches), Wed 5 AM to Fri 5 AM, from Monday evening and overnight model runs_ (table assumes typical density).
 
 | **Model** | **Bridger** | **Big Sky** |
 | --- | --- | --- |
