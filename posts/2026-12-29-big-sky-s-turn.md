@@ -7,7 +7,8 @@ tags:
   - bridger bowl
   - snow
   - bozeman
-draft: true
+  - atmospheric river
+draft: false
 email: true
 description: Atmospheric river slams California; Big Sky gets some dense spillover snow
 image: ''
