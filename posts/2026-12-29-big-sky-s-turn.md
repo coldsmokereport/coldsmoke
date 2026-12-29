@@ -21,7 +21,6 @@ After December's last few storms came in bigger at Bridger, we haven't forgotten
 </video>
 
 ![](/assets/images/Screen%20Shot%202026-12-29%20at%203.32.18%20PM.png)![](/assets/images/Screen%20Shot%202026-12-29%20at%203.31.18%20PM.png)
-
 _NWS forecasts this afternoon: Blizzard Warning near South Lake Tahoe (Meyers), Flood Watch north of Los Angeles (Santa Clarita)._
 
 Although the brunt of the moisture and precipitation will be to our south and west, some remnants will still penetrate far enough into the interior to bring us some precipitation and snowfall. And as is often the case with atmospheric rivers, stronger upper-level flow and winds will lead to breezier-than-normal conditions on the mountains for Wednesday into Thursday, with gusts on the ridges 30+ mph. Right now most of the model guidance has Big Sky right on the edge of the atmospheric river plume; thus it could really be a boom/bust for them, but guidance has been trending a bit more aggressive with snowfall totals. Each dot is a model run since Saturday; the snow totals for Wed–Fri at Big Sky went from under 1" to about 3".
