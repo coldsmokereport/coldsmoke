@@ -25,7 +25,7 @@ Although the brunt of the moisture and precipitation will be to our south and we
 
 ![](/assets/images/fig_blog_storm_trend_v1.png)
 
-Because of the wind, I’d expect higher snow densities, and thus am expecting a dense 2-5 + inches. Farther north in the Bridgers, totals will likely be less around an inch or so. There’s a small outside chance of more indicated by the GEFS (American model) ensemble spread, but this seems lower probability right now, and if anyone’s likely to come out bigger or surprise in this case I think it’d be Big Sky.
+Because of the wind, I’d expect higher snow densities, and thus am expecting a dense 2-5 + inches at Big Sky. Farther north in the Bridgers, totals will likely be less around an inch or so. There’s a small outside chance of more indicated by the GEFS (American model) ensemble spread, but this seems lower probability right now, and if anyone’s likely to come out bigger or surprise in this case I think it’d be Big Sky.
 
 | **Model** | **Bridger** | **Big Sky** |
 | Euro ens median (10–90%) | 0.7" (0.3–2.4) | 2.9" (1.5–4.4) |
