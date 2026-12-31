@@ -383,7 +383,14 @@ def build_site(base: str, skip_data: bool = False):
     # Feed, assets, housekeeping
     write(out / "feed.xml", build_feed(env, posts))
     write(out / "sitemap.xml", build_sitemap(env, posts, page_paths, dated_paths))
+    # robots.txt opts out of AI training only; search/citation bots stay allowed.
+    # __usage_ai-training = draft-kelley-aipref-training-preference-signal
+    no_training = ["__usage_ai-training", "GPTBot", "ClaudeBot", "Google-Extended",
+                   "Applebot-Extended", "Meta-ExternalAgent", "CCBot"]
     write(out / "robots.txt",
+          "# No AI training. Search, citation and linking are welcome.\n"
+          + "".join(f"User-agent: {t}\n" for t in no_training)
+          + "Disallow: /\n\n"
           f"User-agent: *\nDisallow: /admin/\n\nSitemap: {config.BASE_URL_ABS}/sitemap.xml\n")
     copy_tree(config.STATIC_DIR, out / "assets")
     copy_tree(config.POSTS_DIR / "images", out / "assets" / "images")
