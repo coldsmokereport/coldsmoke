@@ -19,9 +19,9 @@ When forecasting for snowfall, one of the first things we look for is the overal
 
 ![](/assets/images/p6_uncertainty_plain.png)
 
-Just factoring in the uncertainty in the storm position this begins to create uncertainty within the forecast, typically on the order of a few inches in either direction of the base 6 inches (solid bars), however, there are outlier cases like the [atmospheric river event](https://coldsmokereport.com/posts/how-did-this-record-breaking-storm-happen-and-white-christmas/) (line extensions). 
+Just factoring in the uncertainty in the storm position this begins to create uncertainty within the forecast, typically on the order of a few inches in either direction of the base 6 inches (solid bars, above. Below is an example of how this evolved with our most recent snow this morning. [Atmospheric river events](https://coldsmokereport.com/posts/how-did-this-record-breaking-storm-happen-and-white-christmas/) tend to be particularly tricky because small embedded disturbances and moisture surges are typically what's needed to reach SW Montana but those often aren't well ofrecasted.
 
-![](/assets/images/p1_plain.png)
+![](/assets/images/p1b_storm_shift.png)
 
 An additional uncertainty is the snowfall density. We can generally have a decent idea of snow densities, however, this is a multi-faceted problem that is largely influence by temperature (during which the snow is falling), wind (stronger can fracture crystals leading to denser snow), and evolution of both of these parameters (a warmer storm that turns colder will have less snow compaction than a storm that begins cold and gets warmer). 
 
