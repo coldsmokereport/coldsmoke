@@ -7,7 +7,7 @@ tags:
   - bridger bowl
   - big sky
   - bozeman
-draft: true
+draft: false
 email: true
 description: How a 6-inch forecast can turn into 4 inches or 16.
 image: ''
@@ -21,7 +21,7 @@ When forecasting for snowfall, one of the first things we look for is the overal
 
 _Range of snowfall from one model forecast of 0.5 inches of water, stacking sources of uncertainty. Bars show the middle half of outcomes and lines the middle 80%. Based on GFS forecasts and snow measurements, 2021–26._
 
-Just factoring in the uncertainty in the storm position and terrain, this begins to create uncertainty within the forecast, typically from about 2 inches lower to 4 inches higher than the base 6 inches (first solid bar, above). Below is an example of how this evolved with our most recent snow this morning. [Atmospheric river events](https://coldsmokereport.com/posts/how-did-this-record-breaking-storm-happen-and-white-christmas/) tend to be particularly tricky because small embedded disturbances and moisture surges are typically what's needed to reach SW Montana but those often aren't well forecasted.
+Just factoring in the unknown storm position and terrain, this begins to create uncertainty within the forecast, typically from about 2 inches lower to 4 inches higher than the base 6 inches (first solid bar, above). Below is an example of how this evolved with our most recent snow this morning. [Atmospheric river events](https://coldsmokereport.com/posts/how-did-this-record-breaking-storm-happen-and-white-christmas/) tend to be particularly tricky because small embedded disturbances and moisture surges are typically what's needed to reach SW Montana, but those often aren't well forecasted.
 
 ![](/assets/images/p1b_storm_shift.png)
 
