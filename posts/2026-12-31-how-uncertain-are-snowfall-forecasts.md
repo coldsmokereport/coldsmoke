@@ -44,6 +44,6 @@ Finally, another big source of uncertainty is simply location. For instance, eve
 
 _Top: Illustrative cloud and snowfall at Bridger Bowl. Bottom: new snow on the upper mountain (read from the red chair cam) and at Alpine (snow sensor), Dec 11–12._
 
-Looking ahead at the forecast: It looks like we'll continue to stay in an active pattern through the weekend. While I don't expect any huge storms, I think there are at least a few opportunities for continued refreshes, up to a few inches total or each disturbance that moves through, with Big Sky favored. It's too early to say for sure, but Sunday may be the best skiing day in this sequence. This should keep things skiing pretty well into the New Year. Thanks for reading and here's to a 2027 filled with lots more snow! 🥂
+Looking ahead at the forecast: It looks like we'll continue to stay in an active pattern through the weekend. While I don't expect any huge storms, I think there are at least a few opportunities for continued refreshes, up to a couple inches total for each disturbance that moves through, with Big Sky favored. It's too early to say for sure, but Sunday may be the best skiing day in this sequence. This should keep things skiing pretty well into the New Year. Thanks for reading and here's to a 2027 filled with lots more snow! 🥂
 
 -Trey
