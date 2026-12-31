@@ -5,8 +5,35 @@
   <link href="https://coldsmokereport.com/feed.xml" rel="self"/>
   <link href="https://coldsmokereport.com/"/>
   <id>https://coldsmokereport.com/</id>
-  <updated>2026-12-29T12:00:00Z</updated>
+  <updated>2026-12-31T12:00:00Z</updated>
   <author><name>Trey</name></author>
+  
+  <entry>
+    <title>How Uncertain are Snowfall Forecasts?</title>
+    <link href="https://coldsmokereport.com/posts/how-uncertain-are-snowfall-forecasts/"/>
+    <id>https://coldsmokereport.com/posts/how-uncertain-are-snowfall-forecasts/</id>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <content type="html">&lt;p&gt;I guess it really is just Bridger’s year (sans Jan-March 2026). For the last snowfall of 2026, both Bridger and Big Sky ended up with around 3 inches of dense snow  (.5 to .6 inches of water). Given the high snow densities I bet it skied pretty good this morning. This storm and a few others from December got me thinking about a post that I think might be helpful for you all to better understand how and why forecasting snow is so difficult.&lt;/p&gt;
+&lt;p&gt;When forecasting for snowfall, one of the first things we look for is the overall large-scale (talking about for the entire region extending through the Pacific Northwest) patterns and how confident we are in the model depictions of the evolution of troughs (stormy) or ridges (typically calmer weather). Once we have a decent idea of this, we can start honing in on model-projected snow water equivalent (SWE) for Southwest Montana. Let’s assume a hypothetical scenario where the models are not in good agreement, but we have a good idea that there’s a storm that will impact somewhere in the general vicinity with a potential of around 0.5 inches of water (6 inches of snow with a typical snow ratio). So what are the sources of uncertainty in a typical forecast like this?&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://coldsmokereport.com/assets/images/p6_uncertainty_plain.png&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;Range of snowfall from one model forecast of 0.5 inches of water, stacking sources of uncertainty. Bars show the middle half of outcomes and lines the middle 80%. Based on GFS forecasts and snow measurements, 2021–26.&lt;/p&gt;
+&lt;p&gt;Just factoring in the unknown storm position and terrain, this begins to create uncertainty within the forecast, typically from about 2 inches lower to 4 inches higher than the base 6 inches (first solid bar, above). Below is an example of how this evolved with our most recent snow this morning. &lt;a href=&#34;https://coldsmokereport.com/posts/how-did-this-record-breaking-storm-happen-and-white-christmas/&#34;&gt;Atmospheric river events&lt;/a&gt; tend to be particularly tricky because small embedded disturbances and moisture surges are typically what&#39;s needed to reach SW Montana, but those often aren&#39;t well forecasted.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://coldsmokereport.com/assets/images/p1b_storm_shift.png&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;Water from 11 PM Wednesday to 5 AM Thursday, Dec 30–31. Left and center: forecasts from two runs of the HRRR. Right: measurements at individual sites. Bottom: water forecast for Bridger Bowl by each HRRR run, with the two mapped runs in purple.&lt;/p&gt;
+&lt;p&gt;Furthermore, as we&#39;ve discussed in earlier posts, the models simply are too low resolution to be able to fully resolve mountainous terrain and processes related to snowfall. Below is an example showing what our &amp;quot;high resolution model&amp;quot; actually has in it for terrain vs. what the topography actually looks like. For storms that are driven more by the large scales, this is often less important. However, for stronger orographic forcing cases like the &lt;a href=&#34;https://coldsmokereport.com/posts/powder-for-days/&#34;&gt;Dec 11-12 snow&lt;/a&gt;, this is where terrain is critical.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://coldsmokereport.com/assets/images/p2_plain.png&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;West-to-east slice across the Bridgers showing the real terrain and the smoother terrain used by the HRRR, NOAA&#39;s high-resolution model.&lt;/p&gt;
+&lt;p&gt;An additional uncertainty is the snowfall density. We can generally have a decent idea of snow densities; however, this is a multi-faceted problem that is largely influenced by temperature (during which the snow is falling), wind (stronger wind can fracture crystals leading to denser snow), and evolution of both of these parameters (a warmer storm that turns colder will have less snow compaction than a storm that begins cold and gets warmer). &lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://coldsmokereport.com/assets/images/p3_plain.png&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;Inches of snow per inch of water using Bridger Bowl snow data, 2021–26 (gray dots). Photos show crystals typical of each temperature range. Photos: Wilson Bentley, The Metropolitan Museum of Art; Erbe and Pooley, USDA-ARS.&lt;/p&gt;
+&lt;p&gt;Finally, another big source of uncertainty is simply location. For instance, even at Bridger over just a horizontal distance of less than a mile, we can see double the amount of snow near the ridge compared to slightly lower elevation near Alpine. In the hypothetical example you can see how our forecast quickly evolves into having a potential range of anywhere from 4 to 16 inches. However, this only covers the middle half of outcomes! If you widen it to the middle 80%, that range is about 2 to 30 inches, which is not a useful forecast haha. This is where actual human forecast input, knowledge, etc. can still outperform computer models. This is also partly a reason why it may often feel like the NWS forecasts aren’t verifying (or even the ones that I make). We only have a few sensors to verify with, when in reality there can often be huge variability in the snow depth, quality, etc. just within subtle changes in elevation and aspect within a single ski area.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://coldsmokereport.com/assets/images/p4_plain.png&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
+&lt;p class=&#34;caption&#34;&gt;Top: Illustrative cloud and snowfall at Bridger Bowl. Bottom: new snow on the upper mountain (read from the red chair cam) and at Alpine (snow sensor), Dec 11–12.&lt;/p&gt;
+&lt;p&gt;Looking ahead at the forecast: It looks like we&#39;ll continue to stay in an active pattern through the weekend. While I don&#39;t expect any huge storms, I think there are at least a few opportunities for continued refreshes, up to a couple inches total for each disturbance that moves through, with Big Sky favored. It&#39;s too early to say for sure, but Sunday may be the best skiing day in this sequence. This should keep things skiing pretty well into the New Year. Thanks for reading and here&#39;s to a 2027 filled with lots more snow! 🥂&lt;/p&gt;
+&lt;p&gt;-Trey&lt;/p&gt;
+</content>
+    <category term="forecast"/><category term="snowfall"/><category term="bridger bowl"/><category term="big sky"/><category term="bozeman"/>
+  </entry>
   
   <entry>
     <title>Big Sky&#39;s Turn?</title>
@@ -458,31 +485,6 @@
 &lt;p&gt;P.S. I&#39;m back in town, so sorry in advance for any potential upcoming dry spell ;). Hopefully it&#39;ll be short-lived. I should have a little more time than the past week or 2 in the coming weeks to provide some more detailed posts/analysis.&lt;/p&gt;
 </content>
     <category term="forecast"/><category term="bridger bowl"/><category term="big sky"/><category term="snow"/><category term="ski"/>
-  </entry>
-  
-  <entry>
-    <title>Winter has arrived!</title>
-    <link href="https://coldsmokereport.com/posts/winter-has-arrived/"/>
-    <id>https://coldsmokereport.com/posts/winter-has-arrived/</id>
-    <updated>2026-11-18T12:00:00Z</updated>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Update 11/19 PM:&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Quick update: Remember that 20–30% I talked about the other day? Well, it looks like we’ve trended in the wrong direction towards those solutions, hence why we say it’s probabilistic. What happened? The bulk of Thursday PM / Friday AM&#39;s snow trended farther south; however, at least the Friday-night WNW/NW flow behind the front still looks solid and could produce decent totals. With that, I think it’s more likely we’ll end up in the lower half of the range now with the action primarily coming early Friday with a break midday before peaking late PM. Also, just wanted to add that snowfall for this storm will likely be lower density (not quite cold smoke but in that direction), which could help compensate for the storm track shifts a bit but isn&#39;t quite as conducive to base building. All that said, all snow is good snow :)&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Original Post from 11/18 early AM:&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Both the snow water equivalent (SWE) and the snowfall totals busted to the high side at Bridger! Right now Brackett Creek’s SNOTEL is around 9 inches and Bridger Bowl is at around 10–11 inches and still creeping up with a few more hours of post-frontal snow showers still to come. Ullr 🙌 The water equivalent is also quite impressive with anywhere from 0.6–1” of SWE. Big Sky looks like it’s hitting right within its upper range with around 5–7 inches being reported there. The water equivalent bust is great news, as that’s what is most important this time of year to build our base for the rest of the season.&lt;/p&gt;
-&lt;p&gt;Rest of the week: Things will clear out later today, and Thursday looks relatively dry and breezy with much colder temperatures than we’ve seen the past few weeks. Then a slow-moving low will track to our southwest, and we should get some of the wraparound moisture here in SW Montana. Right now, this next storm looks to begin Thursday PM and continue through Friday, with light snow showers possibly continuing into Saturday. Models are trending towards a wetter solution; however, the forecast numbers below hinge on that trend holding. I&#39;d give things about a 20–30% chance of falling beneath those predicted ranges. I know often we want deterministic (yes, no, amount) type forecasts but it&#39;s very much probabilistic, so just figured I&#39;d pass that along to you all as well.&lt;/p&gt;
-&lt;div class=&#34;embed&#34;&gt;&lt;video controls autoplay loop muted playsinline width=&#34;100%&#34;&gt;
-  &lt;source src=&#34;https://coldsmokereport.com/assets/images/pattern_change_v2_2026111800.mp4&#34; type=&#34;video/mp4&#34;&gt;
-&lt;/video&gt;&lt;/div&gt;
-&lt;p class=&#34;caption&#34;&gt;ECMWF ensemble-average upper-level (500-mb) pattern, Wednesday through Monday morning.&lt;/p&gt;
-&lt;p&gt;Thursday through Saturday:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Bridger and Big Sky: 4–8 inches&lt;/li&gt;
-&lt;li&gt;Bozeman: 1–2 inches&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Looking further ahead, a deep trough could set up off the West Coast early next week, so Thanksgiving week could be worth watching as well. Thanks for reading!&lt;/p&gt;
-&lt;p&gt;-Trey&lt;/p&gt;
-</content>
-    <category term="forecast"/><category term="snow"/><category term="bridger bowl"/><category term="ski"/><category term="big sky"/>
   </entry>
   
 </feed>
